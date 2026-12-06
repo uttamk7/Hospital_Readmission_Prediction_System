@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Data (download with `make data`; UCI dataset, CC BY 4.0) and runtime state
+backend/data/
+backend/logs/
+catboost_info/
+*.db
+*.db-wal
+*.db-shm
+
+# Trained model binaries are large; regenerate with `make train`
+backend/models/registry/**/model.joblib
+# Per-patient explainability/sample data derived from the clinical dataset
+backend/models/registry/**/background.parquet
+backend/models/registry/_shared/batch_example_50.csv
+backend/models/registry/_shared/examples.json
+
+# Secrets
+.env
+backend/.env
+frontend/.env
+
+# Node / frontend build output
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+
+.DS_Store
+docs/
+codex/
+GUIDELINES FOR CAPSTONEPROJECT-MDS 6208 (1).pdf

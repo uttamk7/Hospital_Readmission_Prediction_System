@@ -1,0 +1,1345 @@
+{
+  "overview": {
+    "raw_encounters": 101766,
+    "raw_patients": 71518,
+    "encounters": 99340,
+    "patients": 69987,
+    "raw_columns": 50,
+    "positive_rate": 0.11389,
+    "years": "1999-2008",
+    "hospitals": 130
+  },
+  "class_balance_3way": [
+    {
+      "label": "NO",
+      "n": 54864,
+      "rate": 0.53912
+    },
+    {
+      "label": ">30",
+      "n": 35545,
+      "rate": 0.34928
+    },
+    {
+      "label": "<30",
+      "n": 11357,
+      "rate": 0.1116
+    }
+  ],
+  "class_balance_binary": [
+    {
+      "label": "Readmitted <30 days",
+      "n": 11314
+    },
+    {
+      "label": "Not readmitted <30 days",
+      "n": 88026
+    }
+  ],
+  "encounters_per_patient": [
+    {
+      "encounters": "1",
+      "patients": 53646
+    },
+    {
+      "encounters": "2",
+      "patients": 10218
+    },
+    {
+      "encounters": "3",
+      "patients": 3233
+    },
+    {
+      "encounters": "4",
+      "patients": 1354
+    },
+    {
+      "encounters": "5+",
+      "patients": 1536
+    }
+  ],
+  "by_age": [
+    {
+      "group": "[0-10)",
+      "label": "[0-10)",
+      "n": 160,
+      "readmit_rate": 0.01875
+    },
+    {
+      "group": "[10-20)",
+      "label": "[10-20)",
+      "n": 690,
+      "readmit_rate": 0.05797
+    },
+    {
+      "group": "[20-30)",
+      "label": "[20-30)",
+      "n": 1649,
+      "readmit_rate": 0.14312
+    },
+    {
+      "group": "[30-40)",
+      "label": "[30-40)",
+      "n": 3764,
+      "readmit_rate": 0.11265
+    },
+    {
+      "group": "[40-50)",
+      "label": "[40-50)",
+      "n": 9607,
+      "readmit_rate": 0.10659
+    },
+    {
+      "group": "[50-60)",
+      "label": "[50-60)",
+      "n": 17060,
+      "readmit_rate": 0.09771
+    },
+    {
+      "group": "[60-70)",
+      "label": "[60-70)",
+      "n": 22058,
+      "readmit_rate": 0.11302
+    },
+    {
+      "group": "[70-80)",
+      "label": "[70-80)",
+      "n": 25329,
+      "readmit_rate": 0.12057
+    },
+    {
+      "group": "[80-90)",
+      "label": "[80-90)",
+      "n": 16434,
+      "readmit_rate": 0.12565
+    },
+    {
+      "group": "[90-100)",
+      "label": "[90-100)",
+      "n": 2589,
+      "readmit_rate": 0.11896
+    }
+  ],
+  "by_gender": [
+    {
+      "group": "Female",
+      "label": "Female",
+      "n": 53454,
+      "readmit_rate": 0.11464
+    },
+    {
+      "group": "Male",
+      "label": "Male",
+      "n": 45886,
+      "readmit_rate": 0.11302
+    }
+  ],
+  "by_race": [
+    {
+      "group": "Caucasian",
+      "label": "Caucasian",
+      "n": 74220,
+      "readmit_rate": 0.11528
+    },
+    {
+      "group": "AfricanAmerican",
+      "label": "AfricanAmerican",
+      "n": 18772,
+      "readmit_rate": 0.11448
+    },
+    {
+      "group": "Missing",
+      "label": "Missing",
+      "n": 2232,
+      "readmit_rate": 0.08423
+    },
+    {
+      "group": "Hispanic",
+      "label": "Hispanic",
+      "n": 2017,
+      "readmit_rate": 0.10511
+    },
+    {
+      "group": "Other",
+      "label": "Other",
+      "n": 1471,
+      "readmit_rate": 0.09789
+    },
+    {
+      "group": "Asian",
+      "label": "Asian",
+      "n": 628,
+      "readmit_rate": 0.1035
+    }
+  ],
+  "by_number_inpatient": [
+    {
+      "group": "0",
+      "label": "0",
+      "n": 66242,
+      "readmit_rate": 0.0859
+    },
+    {
+      "group": "1",
+      "label": "1",
+      "n": 18984,
+      "readmit_rate": 0.13253
+    },
+    {
+      "group": "2",
+      "label": "2",
+      "n": 7300,
+      "readmit_rate": 0.17932
+    },
+    {
+      "group": "3",
+      "label": "3",
+      "n": 3271,
+      "readmit_rate": 0.21033
+    },
+    {
+      "group": "4",
+      "label": "4",
+      "n": 1574,
+      "readmit_rate": 0.24142
+    },
+    {
+      "group": "5+",
+      "label": "5+",
+      "n": 1969,
+      "readmit_rate": 0.37125
+    }
+  ],
+  "by_number_emergency": [
+    {
+      "group": "0",
+      "label": "0",
+      "n": 88246,
+      "readmit_rate": 0.10687
+    },
+    {
+      "group": "1",
+      "label": "1",
+      "n": 7474,
+      "readmit_rate": 0.14678
+    },
+    {
+      "group": "2",
+      "label": "2",
+      "n": 1984,
+      "readmit_rate": 0.1875
+    },
+    {
+      "group": "3+",
+      "label": "3+",
+      "n": 1636,
+      "readmit_rate": 0.25306
+    }
+  ],
+  "by_time_in_hospital": [
+    {
+      "group": "1",
+      "label": "1",
+      "n": 13822,
+      "readmit_rate": 0.08392
+    },
+    {
+      "group": "2",
+      "label": "2",
+      "n": 16891,
+      "readmit_rate": 0.10088
+    },
+    {
+      "group": "3",
+      "label": "3",
+      "n": 17432,
+      "readmit_rate": 0.10802
+    },
+    {
+      "group": "4",
+      "label": "4",
+      "n": 13684,
+      "readmit_rate": 0.11992
+    },
+    {
+      "group": "5",
+      "label": "5",
+      "n": 9749,
+      "readmit_rate": 0.12268
+    },
+    {
+      "group": "6",
+      "label": "6",
+      "n": 7355,
+      "readmit_rate": 0.12862
+    },
+    {
+      "group": "7",
+      "label": "7",
+      "n": 5696,
+      "readmit_rate": 0.13114
+    },
+    {
+      "group": "8",
+      "label": "8",
+      "n": 4270,
+      "readmit_rate": 0.1459
+    },
+    {
+      "group": "9",
+      "label": "9",
+      "n": 2879,
+      "readmit_rate": 0.14276
+    },
+    {
+      "group": "10",
+      "label": "10",
+      "n": 2262,
+      "readmit_rate": 0.1481
+    },
+    {
+      "group": "11",
+      "label": "11",
+      "n": 1770,
+      "readmit_rate": 0.10847
+    },
+    {
+      "group": "12",
+      "label": "12",
+      "n": 1383,
+      "readmit_rate": 0.13955
+    },
+    {
+      "group": "13",
+      "label": "13",
+      "n": 1152,
+      "readmit_rate": 0.12934
+    },
+    {
+      "group": "14",
+      "label": "14",
+      "n": 995,
+      "readmit_rate": 0.13467
+    }
+  ],
+  "by_num_medications": [
+    {
+      "group": "<10",
+      "label": "<10",
+      "n": 20066,
+      "readmit_rate": 0.08985
+    },
+    {
+      "group": "10-14",
+      "label": "10-14",
+      "n": 28397,
+      "readmit_rate": 0.10737
+    },
+    {
+      "group": "15-19",
+      "label": "15-19",
+      "n": 24186,
+      "readmit_rate": 0.12143
+    },
+    {
+      "group": "20-24",
+      "label": "20-24",
+      "n": 13935,
+      "readmit_rate": 0.13506
+    },
+    {
+      "group": "25-29",
+      "label": "25-29",
+      "n": 6931,
+      "readmit_rate": 0.12899
+    },
+    {
+      "group": "30+",
+      "label": "30+",
+      "n": 5825,
+      "readmit_rate": 0.12858
+    }
+  ],
+  "by_a1c": [
+    {
+      "group": "None",
+      "label": "None",
+      "n": 82506,
+      "readmit_rate": 0.11685
+    },
+    {
+      "group": "Norm",
+      "label": "Norm",
+      "n": 4922,
+      "readmit_rate": 0.09772
+    },
+    {
+      "group": ">7",
+      "label": ">7",
+      "n": 3775,
+      "readmit_rate": 0.10146
+    },
+    {
+      "group": ">8",
+      "label": ">8",
+      "n": 8137,
+      "readmit_rate": 0.09942
+    }
+  ],
+  "by_max_glu_serum": [
+    {
+      "group": "None",
+      "label": "None",
+      "n": 94188,
+      "readmit_rate": 0.11315
+    },
+    {
+      "group": "Norm",
+      "label": "Norm",
+      "n": 2545,
+      "readmit_rate": 0.11552
+    },
+    {
+      "group": ">200",
+      "label": ">200",
+      "n": 1419,
+      "readmit_rate": 0.12967
+    },
+    {
+      "group": ">300",
+      "label": ">300",
+      "n": 1188,
+      "readmit_rate": 0.15067
+    }
+  ],
+  "by_change": [
+    {
+      "group": "No",
+      "label": "No",
+      "n": 53220,
+      "readmit_rate": 0.1084
+    },
+    {
+      "group": "Ch",
+      "label": "Ch",
+      "n": 46120,
+      "readmit_rate": 0.12023
+    }
+  ],
+  "by_diabetes_med": [
+    {
+      "group": "Yes",
+      "label": "Yes",
+      "n": 76717,
+      "readmit_rate": 0.11837
+    },
+    {
+      "group": "No",
+      "label": "No",
+      "n": 22623,
+      "readmit_rate": 0.0987
+    }
+  ],
+  "by_insulin": [
+    {
+      "group": "No",
+      "label": "No",
+      "n": 46376,
+      "readmit_rate": 0.10212
+    },
+    {
+      "group": "Steady",
+      "label": "Steady",
+      "n": 30069,
+      "readmit_rate": 0.11374
+    },
+    {
+      "group": "Up",
+      "label": "Up",
+      "n": 10987,
+      "readmit_rate": 0.13334
+    },
+    {
+      "group": "Down",
+      "label": "Down",
+      "n": 11908,
+      "readmit_rate": 0.14217
+    }
+  ],
+  "by_discharge": [
+    {
+      "group": "1",
+      "label": "Discharged to home",
+      "n": 60232,
+      "readmit_rate": 0.09301
+    },
+    {
+      "group": "3",
+      "label": "Discharged/transferred to SNF",
+      "n": 13954,
+      "readmit_rate": 0.14662
+    },
+    {
+      "group": "6",
+      "label": "Discharged/transferred to home with home health service",
+      "n": 12902,
+      "readmit_rate": 0.12696
+    },
+    {
+      "group": "18",
+      "label": "NULL",
+      "n": 3691,
+      "readmit_rate": 0.12436
+    },
+    {
+      "group": "2",
+      "label": "Discharged/transferred to another short term hospital",
+      "n": 2128,
+      "readmit_rate": 0.16071
+    },
+    {
+      "group": "22",
+      "label": "Discharged/transferred to another rehab fac including rehab units of a hospital .",
+      "n": 1992,
+      "readmit_rate": 0.27711
+    },
+    {
+      "group": "5",
+      "label": "Discharged/transferred to another type of inpatient care institution",
+      "n": 1184,
+      "readmit_rate": 0.20861
+    },
+    {
+      "group": "25",
+      "label": "Not Mapped",
+      "n": 989,
+      "readmit_rate": 0.09302
+    },
+    {
+      "group": "4",
+      "label": "Discharged/transferred to ICF",
+      "n": 815,
+      "readmit_rate": 0.12761
+    },
+    {
+      "group": "7",
+      "label": "Left AMA",
+      "n": 623,
+      "readmit_rate": 0.14446
+    },
+    {
+      "group": "23",
+      "label": "Discharged/transferred to a long term care hospital.",
+      "n": 412,
+      "readmit_rate": 0.07282
+    },
+    {
+      "group": "28",
+      "label": "Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital",
+      "n": 139,
+      "readmit_rate": 0.36691
+    }
+  ],
+  "by_admission_type": [
+    {
+      "group": "1",
+      "label": "Emergency",
+      "n": 52369,
+      "readmit_rate": 0.11828
+    },
+    {
+      "group": "3",
+      "label": "Elective",
+      "n": 18667,
+      "readmit_rate": 0.10489
+    },
+    {
+      "group": "2",
+      "label": "Urgent",
+      "n": 18132,
+      "readmit_rate": 0.1135
+    },
+    {
+      "group": "6",
+      "label": "NULL",
+      "n": 5207,
+      "readmit_rate": 0.11196
+    },
+    {
+      "group": "5",
+      "label": "Not Available",
+      "n": 4617,
+      "readmit_rate": 0.10678
+    },
+    {
+      "group": "8",
+      "label": "Not Mapped",
+      "n": 320,
+      "readmit_rate": 0.08438
+    }
+  ],
+  "by_admission_source": [
+    {
+      "group": "7",
+      "label": "Emergency Room",
+      "n": 55848,
+      "readmit_rate": 0.11979
+    },
+    {
+      "group": "1",
+      "label": "Physician Referral",
+      "n": 29167,
+      "readmit_rate": 0.10697
+    },
+    {
+      "group": "17",
+      "label": "NULL",
+      "n": 6570,
+      "readmit_rate": 0.10715
+    },
+    {
+      "group": "4",
+      "label": "Transfer from a hospital",
+      "n": 3118,
+      "readmit_rate": 0.0991
+    },
+    {
+      "group": "6",
+      "label": "Transfer from another health care facility",
+      "n": 2239,
+      "readmit_rate": 0.09469
+    },
+    {
+      "group": "2",
+      "label": "Clinic Referral",
+      "n": 1081,
+      "readmit_rate": 0.10268
+    },
+    {
+      "group": "5",
+      "label": "Transfer from a Skilled Nursing Facility (SNF)",
+      "n": 806,
+      "readmit_rate": 0.12407
+    },
+    {
+      "group": "3",
+      "label": "HMO Referral",
+      "n": 185,
+      "readmit_rate": 0.15676
+    },
+    {
+      "group": "20",
+      "label": "Not Mapped",
+      "n": 159,
+      "readmit_rate": 0.13836
+    },
+    {
+      "group": "9",
+      "label": "Not Available",
+      "n": 125,
+      "readmit_rate": 0.104
+    }
+  ],
+  "by_primary_diagnosis": [
+    {
+      "group": "Circulatory",
+      "label": "Circulatory",
+      "n": 29680,
+      "readmit_rate": 0.11688
+    },
+    {
+      "group": "Other",
+      "label": "Other",
+      "n": 17793,
+      "readmit_rate": 0.11684
+    },
+    {
+      "group": "Respiratory",
+      "label": "Respiratory",
+      "n": 13934,
+      "readmit_rate": 0.10062
+    },
+    {
+      "group": "Digestive",
+      "label": "Digestive",
+      "n": 9333,
+      "readmit_rate": 0.10822
+    },
+    {
+      "group": "Diabetes",
+      "label": "Diabetes",
+      "n": 8661,
+      "readmit_rate": 0.13105
+    },
+    {
+      "group": "Injury",
+      "label": "Injury",
+      "n": 6851,
+      "readmit_rate": 0.12407
+    },
+    {
+      "group": "Genitourinary",
+      "label": "Genitourinary",
+      "n": 5002,
+      "readmit_rate": 0.11036
+    },
+    {
+      "group": "Musculoskeletal",
+      "label": "Musculoskeletal",
+      "n": 4935,
+      "readmit_rate": 0.09544
+    },
+    {
+      "group": "Neoplasms",
+      "label": "Neoplasms",
+      "n": 3131,
+      "readmit_rate": 0.10891
+    }
+  ],
+  "missingness": [
+    {
+      "column": "weight",
+      "missing_rate": 0.96858
+    },
+    {
+      "column": "medical_specialty",
+      "missing_rate": 0.49082
+    },
+    {
+      "column": "payer_code",
+      "missing_rate": 0.39557
+    },
+    {
+      "column": "race",
+      "missing_rate": 0.02234
+    },
+    {
+      "column": "diag_3",
+      "missing_rate": 0.01398
+    },
+    {
+      "column": "diag_2",
+      "missing_rate": 0.00352
+    },
+    {
+      "column": "diag_1",
+      "missing_rate": 0.00021
+    }
+  ],
+  "numeric_summary": [
+    {
+      "feature": "time_in_hospital",
+      "mean": 4.3794,
+      "median": 4.0,
+      "std": 2.9684,
+      "min": 1.0,
+      "max": 14.0
+    },
+    {
+      "feature": "num_lab_procedures",
+      "mean": 42.9072,
+      "median": 44.0,
+      "std": 19.6099,
+      "min": 1.0,
+      "max": 132.0
+    },
+    {
+      "feature": "num_procedures",
+      "mean": 1.3342,
+      "median": 1.0,
+      "std": 1.7028,
+      "min": 0.0,
+      "max": 6.0
+    },
+    {
+      "feature": "num_medications",
+      "mean": 15.9791,
+      "median": 15.0,
+      "std": 8.0949,
+      "min": 1.0,
+      "max": 81.0
+    },
+    {
+      "feature": "number_outpatient",
+      "mean": 0.3693,
+      "median": 0.0,
+      "std": 1.2652,
+      "min": 0.0,
+      "max": 42.0
+    },
+    {
+      "feature": "number_emergency",
+      "mean": 0.1984,
+      "median": 0.0,
+      "std": 0.9377,
+      "min": 0.0,
+      "max": 76.0
+    },
+    {
+      "feature": "number_inpatient",
+      "mean": 0.631,
+      "median": 0.0,
+      "std": 1.2604,
+      "min": 0.0,
+      "max": 21.0
+    },
+    {
+      "feature": "number_diagnoses",
+      "mean": 7.4018,
+      "median": 8.0,
+      "std": 1.941,
+      "min": 1.0,
+      "max": 16.0
+    },
+    {
+      "feature": "age_num",
+      "mean": 65.7441,
+      "median": 65.0,
+      "std": 15.9454,
+      "min": 5.0,
+      "max": 95.0
+    },
+    {
+      "feature": "total_visits",
+      "mean": 1.1987,
+      "median": 0.0,
+      "std": 2.2942,
+      "min": 0.0,
+      "max": 80.0
+    },
+    {
+      "feature": "n_med_changes",
+      "mean": 0.2874,
+      "median": 0.0,
+      "std": 0.4879,
+      "min": 0.0,
+      "max": 4.0
+    },
+    {
+      "feature": "n_meds_active",
+      "mean": 1.1874,
+      "median": 1.0,
+      "std": 0.9224,
+      "min": 0.0,
+      "max": 6.0
+    },
+    {
+      "feature": "prior_encounters",
+      "mean": 0.6261,
+      "median": 0.0,
+      "std": 1.5278,
+      "min": 0.0,
+      "max": 39.0
+    },
+    {
+      "feature": "prior_readmissions_30d",
+      "mean": 0.1857,
+      "median": 0.0,
+      "std": 0.7187,
+      "min": 0.0,
+      "max": 22.0
+    },
+    {
+      "feature": "prior_readmissions_any",
+      "mean": 0.6204,
+      "median": 0.0,
+      "std": 1.5234,
+      "min": 0.0,
+      "max": 39.0
+    }
+  ],
+  "correlation": {
+    "features": [
+      "time_in_hospital",
+      "num_lab_procedures",
+      "num_procedures",
+      "num_medications",
+      "number_outpatient",
+      "number_emergency",
+      "number_inpatient",
+      "number_diagnoses",
+      "age_num",
+      "total_visits",
+      "n_med_changes",
+      "n_meds_active",
+      "prior_encounters",
+      "prior_readmissions_30d",
+      "prior_readmissions_any"
+    ],
+    "matrix": [
+      [
+        1.0,
+        0.32,
+        0.19,
+        0.464,
+        -0.009,
+        -0.01,
+        0.074,
+        0.221,
+        0.107,
+        0.032,
+        0.161,
+        0.077,
+        0.04,
+        0.043,
+        0.04
+      ],
+      [
+        0.32,
+        1.0,
+        0.052,
+        0.265,
+        -0.008,
+        -0.001,
+        0.04,
+        0.15,
+        0.016,
+        0.017,
+        0.118,
+        0.03,
+        0.01,
+        0.002,
+        0.01
+      ],
+      [
+        0.19,
+        0.052,
+        1.0,
+        0.382,
+        -0.025,
+        -0.039,
+        -0.067,
+        0.07,
+        -0.028,
+        -0.067,
+        0.011,
+        0.004,
+        -0.067,
+        -0.047,
+        -0.067
+      ],
+      [
+        0.464,
+        0.265,
+        0.382,
+        1.0,
+        0.046,
+        0.014,
+        0.065,
+        0.262,
+        0.043,
+        0.067,
+        0.23,
+        0.228,
+        0.061,
+        0.035,
+        0.061
+      ],
+      [
+        -0.009,
+        -0.008,
+        -0.025,
+        0.046,
+        1.0,
+        0.092,
+        0.108,
+        0.095,
+        0.024,
+        0.648,
+        0.031,
+        -0.0,
+        0.107,
+        0.054,
+        0.107
+      ],
+      [
+        -0.01,
+        -0.001,
+        -0.039,
+        0.014,
+        0.092,
+        1.0,
+        0.268,
+        0.056,
+        -0.088,
+        0.606,
+        0.054,
+        0.007,
+        0.279,
+        0.223,
+        0.28
+      ],
+      [
+        0.074,
+        0.04,
+        -0.067,
+        0.065,
+        0.108,
+        0.268,
+        1.0,
+        0.105,
+        -0.044,
+        0.718,
+        0.066,
+        -0.03,
+        0.746,
+        0.67,
+        0.748
+      ],
+      [
+        0.221,
+        0.15,
+        0.07,
+        0.262,
+        0.095,
+        0.056,
+        0.105,
+        1.0,
+        0.241,
+        0.133,
+        0.077,
+        0.014,
+        0.108,
+        0.056,
+        0.106
+      ],
+      [
+        0.107,
+        0.016,
+        -0.028,
+        0.043,
+        0.024,
+        -0.088,
+        -0.044,
+        0.241,
+        1.0,
+        -0.047,
+        -0.065,
+        0.003,
+        -0.042,
+        -0.062,
+        -0.043
+      ],
+      [
+        0.032,
+        0.017,
+        -0.067,
+        0.067,
+        0.648,
+        0.606,
+        0.718,
+        0.133,
+        -0.047,
+        1.0,
+        0.075,
+        -0.013,
+        0.583,
+        0.489,
+        0.584
+      ],
+      [
+        0.161,
+        0.118,
+        0.011,
+        0.23,
+        0.031,
+        0.054,
+        0.066,
+        0.077,
+        -0.065,
+        0.075,
+        1.0,
+        0.311,
+        0.087,
+        0.06,
+        0.086
+      ],
+      [
+        0.077,
+        0.03,
+        0.004,
+        0.228,
+        -0.0,
+        0.007,
+        -0.03,
+        0.014,
+        0.003,
+        -0.013,
+        0.311,
+        1.0,
+        -0.019,
+        -0.026,
+        -0.019
+      ],
+      [
+        0.04,
+        0.01,
+        -0.067,
+        0.061,
+        0.107,
+        0.279,
+        0.746,
+        0.108,
+        -0.042,
+        0.583,
+        0.087,
+        -0.019,
+        1.0,
+        0.813,
+        0.999
+      ],
+      [
+        0.043,
+        0.002,
+        -0.047,
+        0.035,
+        0.054,
+        0.223,
+        0.67,
+        0.056,
+        -0.062,
+        0.489,
+        0.06,
+        -0.026,
+        0.813,
+        1.0,
+        0.814
+      ],
+      [
+        0.04,
+        0.01,
+        -0.067,
+        0.061,
+        0.107,
+        0.28,
+        0.748,
+        0.106,
+        -0.043,
+        0.584,
+        0.086,
+        -0.019,
+        0.999,
+        0.814,
+        1.0
+      ]
+    ]
+  },
+  "univariate_tests": [
+    {
+      "feature": "time_in_hospital",
+      "test": "Mann-Whitney U",
+      "statistic": 545465728.0,
+      "p_value": 1.587928409880796e-62,
+      "mean_readmitted": 4.7675,
+      "mean_not_readmitted": 4.3295
+    },
+    {
+      "feature": "num_lab_procedures",
+      "test": "Mann-Whitney U",
+      "statistic": 519788577.0,
+      "p_value": 2.910622235418685e-14,
+      "mean_readmitted": 44.2221,
+      "mean_not_readmitted": 42.7382
+    },
+    {
+      "feature": "num_procedures",
+      "test": "Mann-Whitney U",
+      "statistic": 494087647.5,
+      "p_value": 0.15284202700655233,
+      "mean_readmitted": 1.2827,
+      "mean_not_readmitted": 1.3408
+    },
+    {
+      "feature": "num_medications",
+      "test": "Mann-Whitney U",
+      "statistic": 541381148.0,
+      "p_value": 9.394582291249127e-52,
+      "mean_readmitted": 16.9089,
+      "mean_not_readmitted": 15.8595
+    },
+    {
+      "feature": "number_outpatient",
+      "test": "Mann-Whitney U",
+      "statistic": 518223877.0,
+      "p_value": 7.719281277130701e-28,
+      "mean_readmitted": 0.4369,
+      "mean_not_readmitted": 0.3606
+    },
+    {
+      "feature": "number_emergency",
+      "test": "Mann-Whitney U",
+      "statistic": 529815600.5,
+      "p_value": 1.2446897513436821e-91,
+      "mean_readmitted": 0.3577,
+      "mean_not_readmitted": 0.178
+    },
+    {
+      "feature": "number_inpatient",
+      "test": "Mann-Whitney U",
+      "statistic": 604789932.5,
+      "p_value": 0.0,
+      "mean_readmitted": 1.2227,
+      "mean_not_readmitted": 0.5549
+    },
+    {
+      "feature": "number_diagnoses",
+      "test": "Mann-Whitney U",
+      "statistic": 541796552.5,
+      "p_value": 2.6326205180099004e-59,
+      "mean_readmitted": 7.6918,
+      "mean_not_readmitted": 7.3645
+    },
+    {
+      "feature": "age_num",
+      "test": "Mann-Whitney U",
+      "statistic": 519498010.0,
+      "p_value": 2.057331003786632e-14,
+      "mean_readmitted": 66.7315,
+      "mean_not_readmitted": 65.6172
+    },
+    {
+      "feature": "total_visits",
+      "test": "Mann-Whitney U",
+      "statistic": 601737209.5,
+      "p_value": 0.0,
+      "mean_readmitted": 2.0173,
+      "mean_not_readmitted": 1.0934
+    },
+    {
+      "feature": "n_med_changes",
+      "test": "Mann-Whitney U",
+      "statistic": 524189520.5,
+      "p_value": 3.0405696585761097e-32,
+      "mean_readmitted": 0.3359,
+      "mean_not_readmitted": 0.2811
+    },
+    {
+      "feature": "n_meds_active",
+      "test": "Mann-Whitney U",
+      "statistic": 501446578.5,
+      "p_value": 0.19540321411062467,
+      "mean_readmitted": 1.1898,
+      "mean_not_readmitted": 1.1871
+    },
+    {
+      "feature": "prior_encounters",
+      "test": "Mann-Whitney U",
+      "statistic": 591260308.0,
+      "p_value": 0.0,
+      "mean_readmitted": 1.2243,
+      "mean_not_readmitted": 0.5492
+    },
+    {
+      "feature": "prior_readmissions_30d",
+      "test": "Mann-Whitney U",
+      "statistic": 558275222.5,
+      "p_value": 2.769244892516152e-308,
+      "mean_readmitted": 0.4434,
+      "mean_not_readmitted": 0.1525
+    },
+    {
+      "feature": "prior_readmissions_any",
+      "test": "Mann-Whitney U",
+      "statistic": 586100058.5,
+      "p_value": 0.0,
+      "mean_readmitted": 1.1992,
+      "mean_not_readmitted": 0.546
+    },
+    {
+      "feature": "race",
+      "test": "Chi-square",
+      "statistic": 26.883635167346682,
+      "dof": 5,
+      "p_value": 6.0097078222655225e-05,
+      "cramers_v": 0.0165
+    },
+    {
+      "feature": "gender",
+      "test": "Chi-square",
+      "statistic": 0.6272251034884233,
+      "dof": 1,
+      "p_value": 0.42837499474371954,
+      "cramers_v": 0.0025
+    },
+    {
+      "feature": "admission_type_id",
+      "test": "Chi-square",
+      "statistic": 32.58822159214495,
+      "dof": 7,
+      "p_value": 3.15857860618608e-05,
+      "cramers_v": 0.0181
+    },
+    {
+      "feature": "discharge_disposition_id",
+      "test": "Chi-square",
+      "statistic": 1321.9027677709098,
+      "dof": 20,
+      "p_value": 6.027940027285415e-268,
+      "cramers_v": 0.1154
+    },
+    {
+      "feature": "admission_source_id",
+      "test": "Chi-square",
+      "statistic": 59.913368378889494,
+      "dof": 16,
+      "p_value": 5.412572380253377e-07,
+      "cramers_v": 0.0246
+    },
+    {
+      "feature": "A1Cresult",
+      "test": "Chi-square",
+      "statistic": 42.57672388653897,
+      "dof": 3,
+      "p_value": 3.0267119133591215e-09,
+      "cramers_v": 0.0207
+    },
+    {
+      "feature": "max_glu_serum",
+      "test": "Chi-square",
+      "statistic": 20.01152805570784,
+      "dof": 3,
+      "p_value": 0.00016881122523122846,
+      "cramers_v": 0.0142
+    },
+    {
+      "feature": "change",
+      "test": "Chi-square",
+      "statistic": 34.150558875158524,
+      "dof": 1,
+      "p_value": 5.100858963996715e-09,
+      "cramers_v": 0.0185
+    },
+    {
+      "feature": "diabetesMed",
+      "test": "Chi-square",
+      "statistic": 66.75334531448473,
+      "dof": 1,
+      "p_value": 3.07694813880158e-16,
+      "cramers_v": 0.0259
+    },
+    {
+      "feature": "diag_1_grp",
+      "test": "Chi-square",
+      "statistic": 85.46704266593164,
+      "dof": 9,
+      "p_value": 1.316100467778861e-14,
+      "cramers_v": 0.0293
+    },
+    {
+      "feature": "insulin",
+      "test": "Chi-square",
+      "statistic": 199.21905417624956,
+      "dof": 3,
+      "p_value": 6.221589349418077e-43,
+      "cramers_v": 0.0448
+    },
+    {
+      "feature": "metformin",
+      "test": "Chi-square",
+      "statistic": 69.90778744016099,
+      "dof": 3,
+      "p_value": 4.466876526126017e-15,
+      "cramers_v": 0.0265
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "folds": 5,
+  "cv": "StratifiedGroupKFold(5) on the training split",
+  "threshold_note": "recall/precision at 0.5 use uncalibrated probabilities to show the effect of imbalance handling on the default decision rule",
+  "results": [
+    {
+      "experiment": "X2",
+      "model": "logreg",
+      "variant": "class weighting (balanced)",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 54.8,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.67484,
+        "std": 0.00217
+      },
+      "pr_auc": {
+        "mean": 0.22683,
+        "std": 0.00749
+      },
+      "brier_uncalibrated": {
+        "mean": 0.22232,
+        "std": 0.00067
+      },
+      "recall_at_0_5": {
+        "mean": 0.5495,
+        "std": 0.00494
+      },
+      "precision_at_0_5": {
+        "mean": 0.18938,
+        "std": 0.00204
+      },
+      "flagged_at_0_5": {
+        "mean": 0.33077,
+        "std": 0.00197
+      }
+    },
+    {
+      "experiment": "X2",
+      "model": "logreg",
+      "variant": "no imbalance handling",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 50.0,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.67361,
+        "std": 0.00203
+      },
+      "pr_auc": {
+        "mean": 0.22671,
+        "std": 0.00732
+      },
+      "brier_uncalibrated": {
+        "mean": 0.0963,
+        "std": 0.00041
+      },
+      "recall_at_0_5": {
+        "mean": 0.02106,
+        "std": 0.00662
+      },
+      "precision_at_0_5": {
+        "mean": 0.47739,
+        "std": 0.05029
+      },
+      "flagged_at_0_5": {
+        "mean": 0.005,
+        "std": 0.00138
+      }
+    },
+    {
+      "experiment": "X2",
+      "model": "logreg",
+      "variant": "SMOTENC oversampling (train folds only)",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 1412.8,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.5856,
+        "std": 0.00718
+      },
+      "pr_auc": {
+        "mean": 0.16068,
+        "std": 0.00662
+      },
+      "brier_uncalibrated": {
+        "mean": 0.16449,
+        "std": 0.00109
+      },
+      "recall_at_0_5": {
+        "mean": 0.27696,
+        "std": 0.00983
+      },
+      "precision_at_0_5": {
+        "mean": 0.17267,
+        "std": 0.00541
+      },
+      "flagged_at_0_5": {
+        "mean": 0.18285,
+        "std": 0.00363
+      }
+    },
+    {
+      "experiment": "X2",
+      "model": "grad_boost",
+      "variant": "class weighting (balanced)",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 35.0,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.67972,
+        "std": 0.00354
+      },
+      "pr_auc": {
+        "mean": 0.22578,
+        "std": 0.00563
+      },
+      "brier_uncalibrated": {
+        "mean": 0.2113,
+        "std": 0.00217
+      },
+      "recall_at_0_5": {
+        "mean": 0.5796,
+        "std": 0.00876
+      },
+      "precision_at_0_5": {
+        "mean": 0.18606,
+        "std": 0.00315
+      },
+      "flagged_at_0_5": {
+        "mean": 0.35518,
+        "std": 0.0075
+      }
+    },
+    {
+      "experiment": "X2",
+      "model": "grad_boost",
+      "variant": "no imbalance handling",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 35.5,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.68014,
+        "std": 0.00404
+      },
+      "pr_auc": {
+        "mean": 0.22993,
+        "std": 0.00591
+      },
+      "brier_uncalibrated": {
+        "mean": 0.09589,
+        "std": 0.00027
+      },
+      "recall_at_0_5": {
+        "mean": 0.00452,
+        "std": 0.00195
+      },
+      "precision_at_0_5": {
+        "mean": 0.53283,
+        "std": 0.09451
+      },
+      "flagged_at_0_5": {
+        "mean": 0.00096,
+        "std": 0.00031
+      }
+    },
+    {
+      "experiment": "X2",
+      "model": "grad_boost",
+      "variant": "SMOTENC oversampling (train folds only)",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 173.0,
+      "note": "",
+      "roc_auc": {
+        "mean": 0.65155,
+        "std": 0.00622
+      },
+      "pr_auc": {
+        "mean": 0.20546,
+        "std": 0.00661
+      },
+      "brier_uncalibrated": {
+        "mean": 0.09917,
+        "std": 0.00041
+      },
+      "recall_at_0_5": {
+        "mean": 0.03264,
+        "std": 0.00718
+      },
+      "precision_at_0_5": {
+        "mean": 0.40977,
+        "std": 0.04131
+      },
+      "flagged_at_0_5": {
+        "mean": 0.00899,
+        "std": 0.00122
+      }
+    },
+    {
+      "experiment": "X3",
+      "model": "grad_boost",
+      "variant": "first encounter per patient only",
+      "n_rows": 55989,
+      "positive_rate": 0.0902,
+      "seconds": 23.2,
+      "note": "Strack et al. (2014) design; removes within-patient dependence",
+      "roc_auc": {
+        "mean": 0.65506,
+        "std": 0.0053
+      },
+      "pr_auc": {
+        "mean": 0.17526,
+        "std": 0.0045
+      },
+      "brier_uncalibrated": {
+        "mean": 0.21111,
+        "std": 0.00241
+      },
+      "recall_at_0_5": {
+        "mean": 0.53485,
+        "std": 0.02623
+      },
+      "precision_at_0_5": {
+        "mean": 0.14588,
+        "std": 0.0036
+      },
+      "flagged_at_0_5": {
+        "mean": 0.33065,
+        "std": 0.01319
+      }
+    },
+    {
+      "experiment": "X4",
+      "model": "grad_boost",
+      "variant": "without prior-utilisation features",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 33.6,
+      "note": "number_outpatient / number_emergency / number_inpatient (and total_visits) neutralised",
+      "roc_auc": {
+        "mean": 0.67078,
+        "std": 0.0062
+      },
+      "pr_auc": {
+        "mean": 0.21921,
+        "std": 0.00571
+      },
+      "brier_uncalibrated": {
+        "mean": 0.21388,
+        "std": 0.00089
+      },
+      "recall_at_0_5": {
+        "mean": 0.57795,
+        "std": 0.01066
+      },
+      "precision_at_0_5": {
+        "mean": 0.18073,
+        "std": 0.00385
+      },
+      "flagged_at_0_5": {
+        "mean": 0.36457,
+        "std": 0.00413
+      }
+    },
+    {
+      "experiment": "X5",
+      "model": "grad_boost",
+      "variant": "without race",
+      "n_rows": 79567,
+      "positive_rate": 0.11399,
+      "seconds": 31.3,
+      "note": "race set to 'Missing' for every encounter",
+      "roc_auc": {
+        "mean": 0.67947,
+        "std": 0.00399
+      },
+      "pr_auc": {
+        "mean": 0.22536,
+        "std": 0.00569
+      },
+      "brier_uncalibrated": {
+        "mean": 0.21311,
+        "std": 0.00131
+      },
+      "recall_at_0_5": {
+        "mean": 0.58909,
+        "std": 0.00445
+      },
+      "precision_at_0_5": {
+        "mean": 0.18577,
+        "std": 0.00324
+      },
+      "flagged_at_0_5": {
+        "mean": 0.36158,
+        "std": 0.0067
+      }
+    }
+  ],
+  "minutes": 30.8
+}

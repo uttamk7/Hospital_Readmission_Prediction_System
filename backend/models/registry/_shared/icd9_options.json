@@ -1,0 +1,2102 @@
+[
+  {
+    "code": "250",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 17752,
+    "description": "Diabetes mellitus"
+  },
+  {
+    "code": "428",
+    "category": "428",
+    "group": "Circulatory",
+    "count": 17534,
+    "description": "Heart failure"
+  },
+  {
+    "code": "276",
+    "category": "276",
+    "group": "Other",
+    "count": 13381,
+    "description": "Disorders of fluid, electrolyte and acid-base balance"
+  },
+  {
+    "code": "414",
+    "category": "414",
+    "group": "Circulatory",
+    "count": 12826,
+    "description": "Other chronic ischemic heart disease"
+  },
+  {
+    "code": "401",
+    "category": "401",
+    "group": "Circulatory",
+    "count": 12308,
+    "description": "Essential hypertension"
+  },
+  {
+    "code": "427",
+    "category": "427",
+    "group": "Circulatory",
+    "count": 11397,
+    "description": "Cardiac dysrhythmias"
+  },
+  {
+    "code": "599",
+    "category": "599",
+    "group": "Genitourinary",
+    "count": 6646,
+    "description": "Other disorders of urethra and urinary tract (incl. UTI)"
+  },
+  {
+    "code": "496",
+    "category": "496",
+    "group": "Respiratory",
+    "count": 5830,
+    "description": "Chronic airway obstruction (COPD), NEC"
+  },
+  {
+    "code": "403",
+    "category": "403",
+    "group": "Circulatory",
+    "count": 5515,
+    "description": "Hypertensive chronic kidney disease"
+  },
+  {
+    "code": "786",
+    "category": "786",
+    "group": "Respiratory",
+    "count": 5236,
+    "description": "Respiratory and other chest symptoms"
+  },
+  {
+    "code": "486",
+    "category": "486",
+    "group": "Respiratory",
+    "count": 5182,
+    "description": "Pneumonia, organism unspecified"
+  },
+  {
+    "code": "780",
+    "category": "780",
+    "group": "Other",
+    "count": 4769,
+    "description": "General symptoms"
+  },
+  {
+    "code": "682",
+    "category": "682",
+    "group": "Other",
+    "count": 4323,
+    "description": "Other cellulitis and abscess"
+  },
+  {
+    "code": "491",
+    "category": "491",
+    "group": "Respiratory",
+    "count": 4282,
+    "description": "Chronic bronchitis"
+  },
+  {
+    "code": "410",
+    "category": "410",
+    "group": "Circulatory",
+    "count": 4140,
+    "description": "Acute myocardial infarction"
+  },
+  {
+    "code": "250.02",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 4066,
+    "description": "Diabetes mellitus without mention of complication"
+  },
+  {
+    "code": "584",
+    "category": "584",
+    "group": "Genitourinary",
+    "count": 3867,
+    "description": "Acute kidney failure"
+  },
+  {
+    "code": "585",
+    "category": "585",
+    "group": "Genitourinary",
+    "count": 3823,
+    "description": "Chronic kidney disease"
+  },
+  {
+    "code": "707",
+    "category": "707",
+    "group": "Other",
+    "count": 3517,
+    "description": "Chronic ulcer of skin"
+  },
+  {
+    "code": "411",
+    "category": "411",
+    "group": "Circulatory",
+    "count": 3196,
+    "description": "Other acute and subacute ischemic heart disease"
+  },
+  {
+    "code": "250.6",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 3142,
+    "description": "Diabetes with neurological manifestations"
+  },
+  {
+    "code": "285",
+    "category": "285",
+    "group": "Other",
+    "count": 3052,
+    "description": "Other and unspecified anemias"
+  },
+  {
+    "code": "518",
+    "category": "518",
+    "group": "Respiratory",
+    "count": 2869,
+    "description": "Other diseases of lung"
+  },
+  {
+    "code": "996",
+    "category": "996",
+    "group": "Injury",
+    "count": 2661,
+    "description": "Complications peculiar to certain specified procedures"
+  },
+  {
+    "code": "493",
+    "category": "493",
+    "group": "Respiratory",
+    "count": 2620,
+    "description": "Asthma"
+  },
+  {
+    "code": "425",
+    "category": "425",
+    "group": "Circulatory",
+    "count": 2583,
+    "description": "Cardiomyopathy"
+  },
+  {
+    "code": "715",
+    "category": "715",
+    "group": "Musculoskeletal",
+    "count": 2482,
+    "description": "Osteoarthrosis and allied disorders"
+  },
+  {
+    "code": "250.01",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 2473,
+    "description": "Type 1 diabetes without complication, not stated as uncontrolled"
+  },
+  {
+    "code": "272",
+    "category": "272",
+    "group": "Other",
+    "count": 2390,
+    "description": "Disorders of lipoid metabolism"
+  },
+  {
+    "code": "424",
+    "category": "424",
+    "group": "Circulatory",
+    "count": 2261,
+    "description": "Other diseases of endocardium (valve disorders)"
+  },
+  {
+    "code": "250.8",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 2169,
+    "description": "Diabetes with other specified manifestations"
+  },
+  {
+    "code": "434",
+    "category": "434",
+    "group": "Circulatory",
+    "count": 2141,
+    "description": "Occlusion of cerebral arteries (stroke)"
+  },
+  {
+    "code": "38",
+    "category": "38",
+    "group": "Other",
+    "count": 2059,
+    "description": "Septicemia"
+  },
+  {
+    "code": "V45",
+    "category": "V45",
+    "group": "Other",
+    "count": 1789,
+    "description": "Other postprocedural states"
+  },
+  {
+    "code": "998",
+    "category": "998",
+    "group": "Injury",
+    "count": 1650,
+    "description": "Other complications of procedures"
+  },
+  {
+    "code": "305",
+    "category": "305",
+    "group": "Other",
+    "count": 1645,
+    "description": "Nondependent abuse of drugs"
+  },
+  {
+    "code": "577",
+    "category": "577",
+    "group": "Digestive",
+    "count": 1588,
+    "description": "Diseases of pancreas"
+  },
+  {
+    "code": "560",
+    "category": "560",
+    "group": "Digestive",
+    "count": 1532,
+    "description": "Intestinal obstruction without hernia"
+  },
+  {
+    "code": "413",
+    "category": "413",
+    "group": "Circulatory",
+    "count": 1481,
+    "description": "Angina pectoris"
+  },
+  {
+    "code": "440",
+    "category": "440",
+    "group": "Circulatory",
+    "count": 1444,
+    "description": "Atherosclerosis"
+  },
+  {
+    "code": "574",
+    "category": "574",
+    "group": "Digestive",
+    "count": 1442,
+    "description": "Cholelithiasis (gallstones)"
+  },
+  {
+    "code": "530",
+    "category": "530",
+    "group": "Digestive",
+    "count": 1438,
+    "description": "Diseases of esophagus"
+  },
+  {
+    "code": "278",
+    "category": "278",
+    "group": "Other",
+    "count": 1327,
+    "description": "Overweight and obesity"
+  },
+  {
+    "code": "562",
+    "category": "562",
+    "group": "Digestive",
+    "count": 1312,
+    "description": "Diverticula of intestine"
+  },
+  {
+    "code": "280",
+    "category": "280",
+    "group": "Other",
+    "count": 1312,
+    "description": "Iron deficiency anemias"
+  },
+  {
+    "code": "296",
+    "category": "296",
+    "group": "Other",
+    "count": 1273,
+    "description": "Episodic mood disorders"
+  },
+  {
+    "code": "578",
+    "category": "578",
+    "group": "Digestive",
+    "count": 1224,
+    "description": "Gastrointestinal hemorrhage"
+  },
+  {
+    "code": "V57",
+    "category": "V57",
+    "group": "Other",
+    "count": 1216,
+    "description": "Rehabilitation procedures"
+  },
+  {
+    "code": "435",
+    "category": "435",
+    "group": "Circulatory",
+    "count": 1165,
+    "description": "Transient cerebral ischemia (TIA)"
+  },
+  {
+    "code": "789",
+    "category": "789",
+    "group": "Other",
+    "count": 1164,
+    "description": "Other abdominal and pelvic symptoms"
+  },
+  {
+    "code": "295",
+    "category": "295",
+    "group": "Other",
+    "count": 1152,
+    "description": "Schizophrenic disorders"
+  },
+  {
+    "code": "402",
+    "category": "402",
+    "group": "Circulatory",
+    "count": 1141,
+    "description": "Hypertensive heart disease"
+  },
+  {
+    "code": "820",
+    "category": "820",
+    "group": "Injury",
+    "count": 1139,
+    "description": "Fracture of neck of femur (hip fracture)"
+  },
+  {
+    "code": "250.7",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 1123,
+    "description": "Diabetes with peripheral circulatory disorders"
+  },
+  {
+    "code": "511",
+    "category": "511",
+    "group": "Respiratory",
+    "count": 1117,
+    "description": "Pleurisy / pleural effusion"
+  },
+  {
+    "code": "41",
+    "category": "41",
+    "group": "Other",
+    "count": 1105,
+    "description": "Bacterial infection in conditions classified elsewhere"
+  },
+  {
+    "code": "997",
+    "category": "997",
+    "group": "Injury",
+    "count": 1076,
+    "description": "Complications affecting specified body systems"
+  },
+  {
+    "code": "453",
+    "category": "453",
+    "group": "Circulatory",
+    "count": 1076,
+    "description": "Other venous embolism and thrombosis"
+  },
+  {
+    "code": "433",
+    "category": "433",
+    "group": "Circulatory",
+    "count": 1071,
+    "description": "Occlusion and stenosis of precerebral arteries"
+  },
+  {
+    "code": "722",
+    "category": "722",
+    "group": "Musculoskeletal",
+    "count": 1031,
+    "description": "Intervertebral disc disorders"
+  },
+  {
+    "code": "250.13",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 963,
+    "description": "Diabetes with ketoacidosis"
+  },
+  {
+    "code": "571",
+    "category": "571",
+    "group": "Digestive",
+    "count": 955,
+    "description": "Chronic liver disease and cirrhosis"
+  },
+  {
+    "code": "535",
+    "category": "535",
+    "group": "Digestive",
+    "count": 924,
+    "description": "Gastritis and duodenitis"
+  },
+  {
+    "code": "785",
+    "category": "785",
+    "group": "Circulatory",
+    "count": 922,
+    "description": "Symptoms involving cardiovascular system"
+  },
+  {
+    "code": "197",
+    "category": "197",
+    "group": "Neoplasms",
+    "count": 918,
+    "description": "Secondary malignant neoplasm of respiratory and digestive systems"
+  },
+  {
+    "code": "V58",
+    "category": "V58",
+    "group": "Other",
+    "count": 883,
+    "description": "Aftercare and other procedures"
+  },
+  {
+    "code": "8",
+    "category": "8",
+    "group": "Other",
+    "count": 880,
+    "description": "Intestinal infections due to other organisms"
+  },
+  {
+    "code": "162",
+    "category": "162",
+    "group": "Neoplasms",
+    "count": 858,
+    "description": "Malignant neoplasm of trachea, bronchus and lung"
+  },
+  {
+    "code": "250.4",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 853,
+    "description": "Diabetes with renal manifestations"
+  },
+  {
+    "code": "426",
+    "category": "426",
+    "group": "Circulatory",
+    "count": 849,
+    "description": "Conduction disorders"
+  },
+  {
+    "code": "458",
+    "category": "458",
+    "group": "Circulatory",
+    "count": 840,
+    "description": "Hypotension"
+  },
+  {
+    "code": "787",
+    "category": "787",
+    "group": "Digestive",
+    "count": 817,
+    "description": "Symptoms involving digestive system"
+  },
+  {
+    "code": "788",
+    "category": "788",
+    "group": "Genitourinary",
+    "count": 779,
+    "description": "Symptoms involving urinary system"
+  },
+  {
+    "code": "287",
+    "category": "287",
+    "group": "Other",
+    "count": 768,
+    "description": "Purpura and other hemorrhagic conditions"
+  },
+  {
+    "code": "733",
+    "category": "733",
+    "group": "Musculoskeletal",
+    "count": 739,
+    "description": "Other disorders of bone and cartilage"
+  },
+  {
+    "code": "724",
+    "category": "724",
+    "group": "Musculoskeletal",
+    "count": 731,
+    "description": "Other disorders of back"
+  },
+  {
+    "code": "648",
+    "category": "648",
+    "group": "Other",
+    "count": 730,
+    "description": "Other current maternal conditions complicating pregnancy"
+  },
+  {
+    "code": "507",
+    "category": "507",
+    "group": "Respiratory",
+    "count": 723,
+    "description": "Pneumonitis due to solids and liquids (aspiration)"
+  },
+  {
+    "code": "250.11",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 717,
+    "description": "Diabetes with ketoacidosis"
+  },
+  {
+    "code": "244",
+    "category": "244",
+    "group": "Other",
+    "count": 700,
+    "description": "Acquired hypothyroidism"
+  },
+  {
+    "code": "250.82",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 694,
+    "description": "Diabetes with other specified manifestations"
+  },
+  {
+    "code": "198",
+    "category": "198",
+    "group": "Neoplasms",
+    "count": 688,
+    "description": "Secondary malignant neoplasm of other specified sites"
+  },
+  {
+    "code": "799",
+    "category": "799",
+    "group": "Other",
+    "count": 663,
+    "description": "Other ill-defined causes of morbidity"
+  },
+  {
+    "code": "730",
+    "category": "730",
+    "group": "Musculoskeletal",
+    "count": 661,
+    "description": "Osteomyelitis and other bone infections"
+  },
+  {
+    "code": "438",
+    "category": "438",
+    "group": "Circulatory",
+    "count": 649,
+    "description": "Late effects of cerebrovascular disease"
+  },
+  {
+    "code": "536",
+    "category": "536",
+    "group": "Digestive",
+    "count": 612,
+    "description": "Disorders of function of stomach"
+  },
+  {
+    "code": "70",
+    "category": "70",
+    "group": "Other",
+    "count": 590,
+    "description": "Viral hepatitis"
+  },
+  {
+    "code": "404",
+    "category": "404",
+    "group": "Circulatory",
+    "count": 574,
+    "description": "Hypertensive heart and chronic kidney disease"
+  },
+  {
+    "code": "294",
+    "category": "294",
+    "group": "Other",
+    "count": 572,
+    "description": "Persistent mental disorders due to other conditions"
+  },
+  {
+    "code": "250.03",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 564,
+    "description": "Diabetes mellitus without mention of complication"
+  },
+  {
+    "code": "569",
+    "category": "569",
+    "group": "Digestive",
+    "count": 562,
+    "description": "Other disorders of intestine"
+  },
+  {
+    "code": "784",
+    "category": "784",
+    "group": "Other",
+    "count": 561,
+    "description": "Symptoms involving head and neck"
+  },
+  {
+    "code": "303",
+    "category": "303",
+    "group": "Other",
+    "count": 559,
+    "description": "Alcohol dependence syndrome"
+  },
+  {
+    "code": "790",
+    "category": "790",
+    "group": "Other",
+    "count": 556,
+    "description": "Nonspecific abnormal blood findings"
+  },
+  {
+    "code": "593",
+    "category": "593",
+    "group": "Genitourinary",
+    "count": 554,
+    "description": "Other disorders of kidney and ureter"
+  },
+  {
+    "code": "415",
+    "category": "415",
+    "group": "Circulatory",
+    "count": 552,
+    "description": "Acute pulmonary heart disease (incl. pulmonary embolism)"
+  },
+  {
+    "code": "558",
+    "category": "558",
+    "group": "Digestive",
+    "count": 550,
+    "description": "Other noninfectious gastroenteritis and colitis"
+  },
+  {
+    "code": "250.12",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 543,
+    "description": "Diabetes with ketoacidosis"
+  },
+  {
+    "code": "590",
+    "category": "590",
+    "group": "Genitourinary",
+    "count": 512,
+    "description": "Infections of kidney"
+  },
+  {
+    "code": "V42",
+    "category": "V42",
+    "group": "Other",
+    "count": 505,
+    "description": "Organ or tissue replaced by transplant"
+  },
+  {
+    "code": "250.41",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 504,
+    "description": "Diabetes with renal manifestations"
+  },
+  {
+    "code": "592",
+    "category": "592",
+    "group": "Genitourinary",
+    "count": 492,
+    "description": "Calculus of kidney and ureter"
+  },
+  {
+    "code": "357",
+    "category": "357",
+    "group": "Other",
+    "count": 489,
+    "description": "Inflammatory and toxic neuropathy"
+  },
+  {
+    "code": "300",
+    "category": "300",
+    "group": "Other",
+    "count": 477,
+    "description": "Anxiety, dissociative and somatoform disorders"
+  },
+  {
+    "code": "466",
+    "category": "466",
+    "group": "Respiratory",
+    "count": 475,
+    "description": "Acute bronchitis and bronchiolitis"
+  },
+  {
+    "code": "112",
+    "category": "112",
+    "group": "Other",
+    "count": 471,
+    "description": "Candidiasis"
+  },
+  {
+    "code": "482",
+    "category": "482",
+    "group": "Respiratory",
+    "count": 470,
+    "description": "Other bacterial pneumonia"
+  },
+  {
+    "code": "331",
+    "category": "331",
+    "group": "Other",
+    "count": 467,
+    "description": "Other cerebral degenerations"
+  },
+  {
+    "code": "V15",
+    "category": "V15",
+    "group": "Other",
+    "count": 462,
+    "description": "Other personal history presenting hazards to health"
+  },
+  {
+    "code": "995",
+    "category": "995",
+    "group": "Injury",
+    "count": 460,
+    "description": "Certain adverse effects NEC"
+  },
+  {
+    "code": "153",
+    "category": "153",
+    "group": "Neoplasms",
+    "count": 452,
+    "description": "Malignant neoplasm of colon"
+  },
+  {
+    "code": "412",
+    "category": "412",
+    "group": "Circulatory",
+    "count": 447,
+    "description": "Old myocardial infarction"
+  },
+  {
+    "code": "396",
+    "category": "396",
+    "group": "Circulatory",
+    "count": 429,
+    "description": "Diseases of mitral and aortic valves"
+  },
+  {
+    "code": "515",
+    "category": "515",
+    "group": "Respiratory",
+    "count": 418,
+    "description": "Postinflammatory pulmonary fibrosis"
+  },
+  {
+    "code": "492",
+    "category": "492",
+    "group": "Respiratory",
+    "count": 409,
+    "description": "Emphysema"
+  },
+  {
+    "code": "263",
+    "category": "263",
+    "group": "Other",
+    "count": 401,
+    "description": "Protein-calorie malnutrition"
+  },
+  {
+    "code": "250.92",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 395,
+    "description": "Diabetes with unspecified complication"
+  },
+  {
+    "code": "202",
+    "category": "202",
+    "group": "Neoplasms",
+    "count": 390,
+    "description": "Malignant neoplasms of lymphoid and histiocytic tissue"
+  },
+  {
+    "code": "591",
+    "category": "591",
+    "group": "Genitourinary",
+    "count": 390,
+    "description": "Hydronephrosis"
+  },
+  {
+    "code": "443",
+    "category": "443",
+    "group": "Circulatory",
+    "count": 385,
+    "description": "Other peripheral vascular disease"
+  },
+  {
+    "code": "342",
+    "category": "342",
+    "group": "Other",
+    "count": 382,
+    "description": "Hemiplegia and hemiparesis"
+  },
+  {
+    "code": "531",
+    "category": "531",
+    "group": "Digestive",
+    "count": 371,
+    "description": "Gastric ulcer"
+  },
+  {
+    "code": "781",
+    "category": "781",
+    "group": "Other",
+    "count": 365,
+    "description": "Symptoms involving nervous and musculoskeletal systems"
+  },
+  {
+    "code": "304",
+    "category": "304",
+    "group": "Other",
+    "count": 362,
+    "description": "Drug dependence"
+  },
+  {
+    "code": "553",
+    "category": "553",
+    "group": "Digestive",
+    "count": 359,
+    "description": "Other abdominal hernia without obstruction"
+  },
+  {
+    "code": "728",
+    "category": "728",
+    "group": "Musculoskeletal",
+    "count": 356,
+    "description": "Disorders of muscle, ligament and fascia"
+  },
+  {
+    "code": "311",
+    "category": "311",
+    "group": "Other",
+    "count": 355,
+    "description": "Depressive disorder, NEC"
+  },
+  {
+    "code": "824",
+    "category": "824",
+    "group": "Injury",
+    "count": 354,
+    "description": "Fracture of ankle"
+  },
+  {
+    "code": "564",
+    "category": "564",
+    "group": "Digestive",
+    "count": 351,
+    "description": "Functional digestive disorders"
+  },
+  {
+    "code": "284",
+    "category": "284",
+    "group": "Other",
+    "count": 348,
+    "description": "Aplastic anemia and bone marrow failure"
+  },
+  {
+    "code": "572",
+    "category": "572",
+    "group": "Digestive",
+    "count": 346,
+    "description": "Sequelae of chronic liver disease"
+  },
+  {
+    "code": "250.1",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 344,
+    "description": "Diabetes with ketoacidosis"
+  },
+  {
+    "code": "729",
+    "category": "729",
+    "group": "Musculoskeletal",
+    "count": 341,
+    "description": "Other disorders of soft tissues"
+  },
+  {
+    "code": "V43",
+    "category": "V43",
+    "group": "Other",
+    "count": 341,
+    "description": "Organ or tissue replaced by other means"
+  },
+  {
+    "code": "V10",
+    "category": "V10",
+    "group": "Other",
+    "count": 334,
+    "description": "Personal history of malignant neoplasm"
+  },
+  {
+    "code": "196",
+    "category": "196",
+    "group": "Neoplasms",
+    "count": 331,
+    "description": "ICD-9 category 196"
+  },
+  {
+    "code": "250.81",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 329,
+    "description": "Diabetes with other specified manifestations"
+  },
+  {
+    "code": "416",
+    "category": "416",
+    "group": "Circulatory",
+    "count": 329,
+    "description": "ICD-9 category 416"
+  },
+  {
+    "code": "600",
+    "category": "600",
+    "group": "Genitourinary",
+    "count": 324,
+    "description": "ICD-9 category 600"
+  },
+  {
+    "code": "250.42",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 321,
+    "description": "Diabetes with renal manifestations"
+  },
+  {
+    "code": "575",
+    "category": "575",
+    "group": "Digestive",
+    "count": 320,
+    "description": "ICD-9 category 575"
+  },
+  {
+    "code": "348",
+    "category": "348",
+    "group": "Other",
+    "count": 310,
+    "description": "Other conditions of brain"
+  },
+  {
+    "code": "812",
+    "category": "812",
+    "group": "Injury",
+    "count": 300,
+    "description": "ICD-9 category 812"
+  },
+  {
+    "code": "444",
+    "category": "444",
+    "group": "Circulatory",
+    "count": 299,
+    "description": "ICD-9 category 444"
+  },
+  {
+    "code": "710",
+    "category": "710",
+    "group": "Musculoskeletal",
+    "count": 296,
+    "description": "ICD-9 category 710"
+  },
+  {
+    "code": "552",
+    "category": "552",
+    "group": "Digestive",
+    "count": 294,
+    "description": "ICD-9 category 552"
+  },
+  {
+    "code": "721",
+    "category": "721",
+    "group": "Musculoskeletal",
+    "count": 293,
+    "description": "ICD-9 category 721"
+  },
+  {
+    "code": "805",
+    "category": "805",
+    "group": "Injury",
+    "count": 292,
+    "description": "ICD-9 category 805"
+  },
+  {
+    "code": "288",
+    "category": "288",
+    "group": "Other",
+    "count": 275,
+    "description": "ICD-9 category 288"
+  },
+  {
+    "code": "782",
+    "category": "782",
+    "group": "Other",
+    "count": 275,
+    "description": "ICD-9 category 782"
+  },
+  {
+    "code": "E878",
+    "category": "E878",
+    "group": "Other",
+    "count": 275,
+    "description": "ICD-9 category E878"
+  },
+  {
+    "code": "286",
+    "category": "286",
+    "group": "Other",
+    "count": 271,
+    "description": "ICD-9 category 286"
+  },
+  {
+    "code": "E849",
+    "category": "E849",
+    "group": "Other",
+    "count": 271,
+    "description": "ICD-9 category E849"
+  },
+  {
+    "code": "532",
+    "category": "532",
+    "group": "Digestive",
+    "count": 266,
+    "description": "ICD-9 category 532"
+  },
+  {
+    "code": "V12",
+    "category": "V12",
+    "group": "Other",
+    "count": 266,
+    "description": "Personal history of certain other diseases"
+  },
+  {
+    "code": "292",
+    "category": "292",
+    "group": "Other",
+    "count": 263,
+    "description": "ICD-9 category 292"
+  },
+  {
+    "code": "V85",
+    "category": "V85",
+    "group": "Other",
+    "count": 263,
+    "description": "ICD-9 category V85"
+  },
+  {
+    "code": "211",
+    "category": "211",
+    "group": "Neoplasms",
+    "count": 257,
+    "description": "ICD-9 category 211"
+  },
+  {
+    "code": "459",
+    "category": "459",
+    "group": "Circulatory",
+    "count": 253,
+    "description": "ICD-9 category 459"
+  },
+  {
+    "code": "437",
+    "category": "437",
+    "group": "Circulatory",
+    "count": 245,
+    "description": "ICD-9 category 437"
+  },
+  {
+    "code": "185",
+    "category": "185",
+    "group": "Neoplasms",
+    "count": 243,
+    "description": "Malignant neoplasm of prostate"
+  },
+  {
+    "code": "719",
+    "category": "719",
+    "group": "Musculoskeletal",
+    "count": 240,
+    "description": "ICD-9 category 719"
+  },
+  {
+    "code": "E888",
+    "category": "E888",
+    "group": "Other",
+    "count": 239,
+    "description": "ICD-9 category E888"
+  },
+  {
+    "code": "E885",
+    "category": "E885",
+    "group": "Other",
+    "count": 228,
+    "description": "ICD-9 category E885"
+  },
+  {
+    "code": "557",
+    "category": "557",
+    "group": "Digestive",
+    "count": 227,
+    "description": "ICD-9 category 557"
+  },
+  {
+    "code": "618",
+    "category": "618",
+    "group": "Genitourinary",
+    "count": 226,
+    "description": "ICD-9 category 618"
+  },
+  {
+    "code": "681",
+    "category": "681",
+    "group": "Other",
+    "count": 225,
+    "description": "ICD-9 category 681"
+  },
+  {
+    "code": "218",
+    "category": "218",
+    "group": "Neoplasms",
+    "count": 224,
+    "description": "ICD-9 category 218"
+  },
+  {
+    "code": "340",
+    "category": "340",
+    "group": "Other",
+    "count": 221,
+    "description": "ICD-9 category 340"
+  },
+  {
+    "code": "576",
+    "category": "576",
+    "group": "Digestive",
+    "count": 221,
+    "description": "ICD-9 category 576"
+  },
+  {
+    "code": "397",
+    "category": "397",
+    "group": "Circulatory",
+    "count": 221,
+    "description": "ICD-9 category 397"
+  },
+  {
+    "code": "174",
+    "category": "174",
+    "group": "Neoplasms",
+    "count": 212,
+    "description": "Malignant neoplasm of female breast"
+  },
+  {
+    "code": "441",
+    "category": "441",
+    "group": "Circulatory",
+    "count": 212,
+    "description": "ICD-9 category 441"
+  },
+  {
+    "code": "595",
+    "category": "595",
+    "group": "Genitourinary",
+    "count": 212,
+    "description": "ICD-9 category 595"
+  },
+  {
+    "code": "290",
+    "category": "290",
+    "group": "Other",
+    "count": 211,
+    "description": "ICD-9 category 290"
+  },
+  {
+    "code": "540",
+    "category": "540",
+    "group": "Digestive",
+    "count": 210,
+    "description": "ICD-9 category 540"
+  },
+  {
+    "code": "731",
+    "category": "731",
+    "group": "Musculoskeletal",
+    "count": 210,
+    "description": "ICD-9 category 731"
+  },
+  {
+    "code": "293",
+    "category": "293",
+    "group": "Other",
+    "count": 209,
+    "description": "ICD-9 category 293"
+  },
+  {
+    "code": "291",
+    "category": "291",
+    "group": "Other",
+    "count": 208,
+    "description": "ICD-9 category 291"
+  },
+  {
+    "code": "455",
+    "category": "455",
+    "group": "Circulatory",
+    "count": 206,
+    "description": "ICD-9 category 455"
+  },
+  {
+    "code": "135",
+    "category": "135",
+    "group": "Other",
+    "count": 203,
+    "description": "ICD-9 category 135"
+  },
+  {
+    "code": "436",
+    "category": "436",
+    "group": "Circulatory",
+    "count": 199,
+    "description": "ICD-9 category 436"
+  },
+  {
+    "code": "490",
+    "category": "490",
+    "group": "Respiratory",
+    "count": 199,
+    "description": "ICD-9 category 490"
+  },
+  {
+    "code": "808",
+    "category": "808",
+    "group": "Injury",
+    "count": 198,
+    "description": "ICD-9 category 808"
+  },
+  {
+    "code": "157",
+    "category": "157",
+    "group": "Neoplasms",
+    "count": 197,
+    "description": "Malignant neoplasm of pancreas"
+  },
+  {
+    "code": "794",
+    "category": "794",
+    "group": "Other",
+    "count": 196,
+    "description": "ICD-9 category 794"
+  },
+  {
+    "code": "250.22",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 195,
+    "description": "Diabetes with hyperosmolarity"
+  },
+  {
+    "code": "596",
+    "category": "596",
+    "group": "Genitourinary",
+    "count": 195,
+    "description": "ICD-9 category 596"
+  },
+  {
+    "code": "204",
+    "category": "204",
+    "group": "Neoplasms",
+    "count": 195,
+    "description": "ICD-9 category 204"
+  },
+  {
+    "code": "581",
+    "category": "581",
+    "group": "Genitourinary",
+    "count": 193,
+    "description": "ICD-9 category 581"
+  },
+  {
+    "code": "250.51",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 193,
+    "description": "Diabetes with ophthalmic manifestations"
+  },
+  {
+    "code": "189",
+    "category": "189",
+    "group": "Neoplasms",
+    "count": 192,
+    "description": "ICD-9 category 189"
+  },
+  {
+    "code": "274",
+    "category": "274",
+    "group": "Other",
+    "count": 190,
+    "description": "ICD-9 category 274"
+  },
+  {
+    "code": "398",
+    "category": "398",
+    "group": "Circulatory",
+    "count": 189,
+    "description": "ICD-9 category 398"
+  },
+  {
+    "code": "242",
+    "category": "242",
+    "group": "Other",
+    "count": 189,
+    "description": "ICD-9 category 242"
+  },
+  {
+    "code": "345",
+    "category": "345",
+    "group": "Other",
+    "count": 188,
+    "description": "ICD-9 category 345"
+  },
+  {
+    "code": "386",
+    "category": "386",
+    "group": "Other",
+    "count": 187,
+    "description": "ICD-9 category 386"
+  },
+  {
+    "code": "250.5",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 184,
+    "description": "Diabetes with ophthalmic manifestations"
+  },
+  {
+    "code": "332",
+    "category": "332",
+    "group": "Other",
+    "count": 182,
+    "description": "ICD-9 category 332"
+  },
+  {
+    "code": "V54",
+    "category": "V54",
+    "group": "Other",
+    "count": 180,
+    "description": "ICD-9 category V54"
+  },
+  {
+    "code": "203",
+    "category": "203",
+    "group": "Neoplasms",
+    "count": 178,
+    "description": "ICD-9 category 203"
+  },
+  {
+    "code": "465",
+    "category": "465",
+    "group": "Respiratory",
+    "count": 174,
+    "description": "ICD-9 category 465"
+  },
+  {
+    "code": "821",
+    "category": "821",
+    "group": "Injury",
+    "count": 171,
+    "description": "ICD-9 category 821"
+  },
+  {
+    "code": "275",
+    "category": "275",
+    "group": "Other",
+    "count": 169,
+    "description": "ICD-9 category 275"
+  },
+  {
+    "code": "537",
+    "category": "537",
+    "group": "Digestive",
+    "count": 168,
+    "description": "ICD-9 category 537"
+  },
+  {
+    "code": "567",
+    "category": "567",
+    "group": "Digestive",
+    "count": 167,
+    "description": "ICD-9 category 567"
+  },
+  {
+    "code": "723",
+    "category": "723",
+    "group": "Musculoskeletal",
+    "count": 166,
+    "description": "ICD-9 category 723"
+  },
+  {
+    "code": "807",
+    "category": "807",
+    "group": "Injury",
+    "count": 163,
+    "description": "ICD-9 category 807"
+  },
+  {
+    "code": "714",
+    "category": "714",
+    "group": "Musculoskeletal",
+    "count": 162,
+    "description": "ICD-9 category 714"
+  },
+  {
+    "code": "255",
+    "category": "255",
+    "group": "Other",
+    "count": 161,
+    "description": "ICD-9 category 255"
+  },
+  {
+    "code": "79",
+    "category": "79",
+    "group": "Other",
+    "count": 161,
+    "description": "ICD-9 category 79"
+  },
+  {
+    "code": "625",
+    "category": "625",
+    "group": "Genitourinary",
+    "count": 160,
+    "description": "ICD-9 category 625"
+  },
+  {
+    "code": "337",
+    "category": "337",
+    "group": "Other",
+    "count": 159,
+    "description": "ICD-9 category 337"
+  },
+  {
+    "code": "568",
+    "category": "568",
+    "group": "Digestive",
+    "count": 158,
+    "description": "ICD-9 category 568"
+  },
+  {
+    "code": "282",
+    "category": "282",
+    "group": "Other",
+    "count": 157,
+    "description": "ICD-9 category 282"
+  },
+  {
+    "code": "301",
+    "category": "301",
+    "group": "Other",
+    "count": 157,
+    "description": "ICD-9 category 301"
+  },
+  {
+    "code": "716",
+    "category": "716",
+    "group": "Musculoskeletal",
+    "count": 153,
+    "description": "ICD-9 category 716"
+  },
+  {
+    "code": "250.83",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 151,
+    "description": "Diabetes with other specified manifestations"
+  },
+  {
+    "code": "823",
+    "category": "823",
+    "group": "Injury",
+    "count": 151,
+    "description": "ICD-9 category 823"
+  },
+  {
+    "code": "726",
+    "category": "726",
+    "group": "Musculoskeletal",
+    "count": 151,
+    "description": "ICD-9 category 726"
+  },
+  {
+    "code": "42",
+    "category": "42",
+    "group": "Other",
+    "count": 148,
+    "description": "ICD-9 category 42"
+  },
+  {
+    "code": "154",
+    "category": "154",
+    "group": "Neoplasms",
+    "count": 144,
+    "description": "ICD-9 category 154"
+  },
+  {
+    "code": "431",
+    "category": "431",
+    "group": "Circulatory",
+    "count": 144,
+    "description": "ICD-9 category 431"
+  },
+  {
+    "code": "327",
+    "category": "327",
+    "group": "Other",
+    "count": 140,
+    "description": "ICD-9 category 327"
+  },
+  {
+    "code": "346",
+    "category": "346",
+    "group": "Other",
+    "count": 138,
+    "description": "ICD-9 category 346"
+  },
+  {
+    "code": "626",
+    "category": "626",
+    "group": "Genitourinary",
+    "count": 136,
+    "description": "ICD-9 category 626"
+  },
+  {
+    "code": "573",
+    "category": "573",
+    "group": "Digestive",
+    "count": 136,
+    "description": "ICD-9 category 573"
+  },
+  {
+    "code": "253",
+    "category": "253",
+    "group": "Other",
+    "count": 136,
+    "description": "ICD-9 category 253"
+  },
+  {
+    "code": "487",
+    "category": "487",
+    "group": "Respiratory",
+    "count": 135,
+    "description": "ICD-9 category 487"
+  },
+  {
+    "code": "188",
+    "category": "188",
+    "group": "Neoplasms",
+    "count": 134,
+    "description": "ICD-9 category 188"
+  },
+  {
+    "code": "250.52",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 134,
+    "description": "Diabetes with ophthalmic manifestations"
+  },
+  {
+    "code": "711",
+    "category": "711",
+    "group": "Musculoskeletal",
+    "count": 133,
+    "description": "ICD-9 category 711"
+  },
+  {
+    "code": "309",
+    "category": "309",
+    "group": "Other",
+    "count": 133,
+    "description": "ICD-9 category 309"
+  },
+  {
+    "code": "429",
+    "category": "429",
+    "group": "Circulatory",
+    "count": 133,
+    "description": "ICD-9 category 429"
+  },
+  {
+    "code": "277",
+    "category": "277",
+    "group": "Other",
+    "count": 132,
+    "description": "ICD-9 category 277"
+  },
+  {
+    "code": "456",
+    "category": "456",
+    "group": "Circulatory",
+    "count": 130,
+    "description": "ICD-9 category 456"
+  },
+  {
+    "code": "250.2",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 129,
+    "description": "Diabetes with hyperosmolarity"
+  },
+  {
+    "code": "344",
+    "category": "344",
+    "group": "Other",
+    "count": 129,
+    "description": "ICD-9 category 344"
+  },
+  {
+    "code": "447",
+    "category": "447",
+    "group": "Circulatory",
+    "count": 128,
+    "description": "ICD-9 category 447"
+  },
+  {
+    "code": "813",
+    "category": "813",
+    "group": "Injury",
+    "count": 125,
+    "description": "ICD-9 category 813"
+  },
+  {
+    "code": "642",
+    "category": "642",
+    "group": "Other",
+    "count": 124,
+    "description": "ICD-9 category 642"
+  },
+  {
+    "code": "298",
+    "category": "298",
+    "group": "Other",
+    "count": 122,
+    "description": "ICD-9 category 298"
+  },
+  {
+    "code": "512",
+    "category": "512",
+    "group": "Respiratory",
+    "count": 120,
+    "description": "ICD-9 category 512"
+  },
+  {
+    "code": "250.43",
+    "category": "250",
+    "group": "Diabetes",
+    "count": 120,
+    "description": "Diabetes with renal manifestations"
+  },
+  {
+    "code": "473",
+    "category": "473",
+    "group": "Respiratory",
+    "count": 119,
+    "description": "ICD-9 category 473"
+  },
+  {
+    "code": "924",
+    "category": "924",
+    "group": "Injury",
+    "count": 118,
+    "description": "ICD-9 category 924"
+  },
+  {
+    "code": "583",
+    "category": "583",
+    "group": "Genitourinary",
+    "count": 116,
+    "description": "ICD-9 category 583"
+  },
+  {
+    "code": "182",
+    "category": "182",
+    "group": "Neoplasms",
+    "count": 112,
+    "description": "ICD-9 category 182"
+  },
+  {
+    "code": "566",
+    "category": "566",
+    "group": "Digestive",
+    "count": 111,
+    "description": "ICD-9 category 566"
+  },
+  {
+    "code": "481",
+    "category": "481",
+    "group": "Respiratory",
+    "count": 111,
+    "description": "ICD-9 category 481"
+  },
+  {
+    "code": "238",
+    "category": "238",
+    "group": "Neoplasms",
+    "count": 111,
+    "description": "ICD-9 category 238"
+  },
+  {
+    "code": "423",
+    "category": "423",
+    "group": "Circulatory",
+    "count": 110,
+    "description": "ICD-9 category 423"
+  },
+  {
+    "code": "53",
+    "category": "53",
+    "group": "Other",
+    "count": 109,
+    "description": "ICD-9 category 53"
+  },
+  {
+    "code": "E932",
+    "category": "E932",
+    "group": "Other",
+    "count": 109,
+    "description": "ICD-9 category E932"
+  },
+  {
+    "code": "852",
+    "category": "852",
+    "group": "Injury",
+    "count": 108,
+    "description": "ICD-9 category 852"
+  },
+  {
+    "code": "432",
+    "category": "432",
+    "group": "Circulatory",
+    "count": 107,
+    "description": "ICD-9 category 432"
+  },
+  {
+    "code": "654",
+    "category": "654",
+    "group": "Other",
+    "count": 107,
+    "description": "ICD-9 category 654"
+  },
+  {
+    "code": "519",
+    "category": "519",
+    "group": "Respiratory",
+    "count": 107,
+    "description": "ICD-9 category 519"
+  },
+  {
+    "code": "783",
+    "category": "783",
+    "group": "Other",
+    "count": 106,
+    "description": "ICD-9 category 783"
+  },
+  {
+    "code": "620",
+    "category": "620",
+    "group": "Genitourinary",
+    "count": 105,
+    "description": "ICD-9 category 620"
+  },
+  {
+    "code": "738",
+    "category": "738",
+    "group": "Musculoskeletal",
+    "count": 104,
+    "description": "ICD-9 category 738"
+  },
+  {
+    "code": "727",
+    "category": "727",
+    "group": "Musculoskeletal",
+    "count": 104,
+    "description": "ICD-9 category 727"
+  },
+  {
+    "code": "362",
+    "category": "362",
+    "group": "Other",
+    "count": 104,
+    "description": "ICD-9 category 362"
+  },
+  {
+    "code": "555",
+    "category": "555",
+    "group": "Digestive",
+    "count": 102,
+    "description": "ICD-9 category 555"
+  },
+  {
+    "code": "289",
+    "category": "289",
+    "group": "Other",
+    "count": 97,
+    "description": "ICD-9 category 289"
+  },
+  {
+    "code": "205",
+    "category": "205",
+    "group": "Neoplasms",
+    "count": 97,
+    "description": "ICD-9 category 205"
+  },
+  {
+    "code": "420",
+    "category": "420",
+    "group": "Circulatory",
+    "count": 96,
+    "description": "ICD-9 category 420"
+  },
+  {
+    "code": "873",
+    "category": "873",
+    "group": "Injury",
+    "count": 96,
+    "description": "ICD-9 category 873"
+  },
+  {
+    "code": "V62",
+    "category": "V62",
+    "group": "Other",
+    "count": 95,
+    "description": "ICD-9 category V62"
+  },
+  {
+    "code": "V09",
+    "category": "V09",
+    "group": "Other",
+    "count": 95,
+    "description": "ICD-9 category V09"
+  },
+  {
+    "code": "V49",
+    "category": "V49",
+    "group": "Other",
+    "count": 93,
+    "description": "ICD-9 category V49"
+  },
+  {
+    "code": "478",
+    "category": "478",
+    "group": "Respiratory",
+    "count": 92,
+    "description": "ICD-9 category 478"
+  },
+  {
+    "code": "608",
+    "category": "608",
+    "group": "Genitourinary",
+    "count": 91,
+    "description": "ICD-9 category 608"
+  },
+  {
+    "code": "850",
+    "category": "850",
+    "group": "Injury",
+    "count": 88,
+    "description": "ICD-9 category 850"
+  },
+  {
+    "code": "151",
+    "category": "151",
+    "group": "Neoplasms",
+    "count": 86,
+    "description": "ICD-9 category 151"
+  },
+  {
+    "code": "E942",
+    "category": "E942",
+    "group": "Other",
+    "count": 86,
+    "description": "ICD-9 category E942"
+  },
+  {
+    "code": "999",
+    "category": "999",
+    "group": "Injury",
+    "count": 85,
+    "description": "ICD-9 category 999"
+  },
+  {
+    "code": "349",
+    "category": "349",
+    "group": "Other",
+    "count": 82,
+    "description": "ICD-9 category 349"
+  },
+  {
+    "code": "155",
+    "category": "155",
+    "group": "Neoplasms",
+    "count": 82,
+    "description": "ICD-9 category 155"
+  },
+  {
+    "code": "333",
+    "category": "333",
+    "group": "Other",
+    "count": 81,
+    "description": "ICD-9 category 333"
+  },
+  {
+    "code": "556",
+    "category": "556",
+    "group": "Digestive",
+    "count": 80,
+    "description": "ICD-9 category 556"
+  },
+  {
+    "code": "446",
+    "category": "446",
+    "group": "Circulatory",
+    "count": 80,
+    "description": "ICD-9 category 446"
+  },
+  {
+    "code": "V55",
+    "category": "V55",
+    "group": "Other",
+    "count": 80,
+    "description": "ICD-9 category V55"
+  },
+  {
+    "code": "241",
+    "category": "241",
+    "group": "Other",
+    "count": 79,
+    "description": "ICD-9 category 241"
+  },
+  {
+    "code": "451",
+    "category": "451",
+    "group": "Circulatory",
+    "count": 79,
+    "description": "ICD-9 category 451"
+  },
+  {
+    "code": "E879",
+    "category": "E879",
+    "group": "Other",
+    "count": 79,
+    "description": "ICD-9 category E879"
+  },
+  {
+    "code": "959",
+    "category": "959",
+    "group": "Injury",
+    "count": 78,
+    "description": "ICD-9 category 959"
+  },
+  {
+    "code": "802",
+    "category": "802",
+    "group": "Injury",
+    "count": 75,
+    "description": "ICD-9 category 802"
+  },
+  {
+    "code": "616",
+    "category": "616",
+    "group": "Genitourinary",
+    "count": 75,
+    "description": "ICD-9 category 616"
+  },
+  {
+    "code": "969",
+    "category": "969",
+    "group": "Injury",
+    "count": 74,
+    "description": "ICD-9 category 969"
+  },
+  {
+    "code": "611",
+    "category": "611",
+    "group": "Genitourinary",
+    "count": 74,
+    "description": "ICD-9 category 611"
+  },
+  {
+    "code": "442",
+    "category": "442",
+    "group": "Circulatory",
+    "count": 74,
+    "description": "ICD-9 category 442"
+  },
+  {
+    "code": "281",
+    "category": "281",
+    "group": "Other",
+    "count": 72,
+    "description": "ICD-9 category 281"
+  },
+  {
+    "code": "614",
+    "category": "614",
+    "group": "Genitourinary",
+    "count": 72,
+    "description": "ICD-9 category 614"
+  },
+  {
+    "code": "550",
+    "category": "550",
+    "group": "Digestive",
+    "count": 71,
+    "description": "ICD-9 category 550"
+  },
+  {
+    "code": "V64",
+    "category": "V64",
+    "group": "Other",
+    "count": 71,
+    "description": "ICD-9 category V64"
+  },
+  {
+    "code": "516",
+    "category": "516",
+    "group": "Respiratory",
+    "count": 70,
+    "description": "ICD-9 category 516"
+  },
+  {
+    "code": "150",
+    "category": "150",
+    "group": "Neoplasms",
+    "count": 70,
+    "description": "ICD-9 category 150"
+  },
+  {
+    "code": "920",
+    "category": "920",
+    "group": "Injury",
+    "count": 70,
+    "description": "ICD-9 category 920"
+  },
+  {
+    "code": "V46",
+    "category": "V46",
+    "group": "Other",
+    "count": 70,
+    "description": "ICD-9 category V46"
+  }
+]

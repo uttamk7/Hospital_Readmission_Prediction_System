@@ -1,0 +1,11 @@
+{
+  "method": "GroupShuffleSplit by patient_nbr",
+  "test_size": 0.2,
+  "n_train": 79567,
+  "n_test": 19773,
+  "train_patients": 55989,
+  "test_patients": 13998,
+  "positive_rate_train": 0.11399198160041223,
+  "positive_rate_test": 0.11348808981945077,
+  "patient_overlap": 0
+}

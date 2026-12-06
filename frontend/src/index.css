@@ -1,0 +1,355 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================
+   Thirty design tokens
+   Light is warm paper + ink; dark is deep ink with lifted surfaces.
+   One accent (clinical teal-green). Risk colours are muted and
+   each has a darker "-ink" variant for AA text on tinted fills.
+   ============================================================ */
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --surface-2: #fbfaf7;
+  --sunken: #f0eee8;
+  --hover: #f3f1ec;
+  --line: #e4e2dc;
+  --line-strong: #d2cfc6;
+  --fg: #16181d;
+  --fg-2: #3b4049;
+  --muted: #676b73;
+  --faint: #9a9da3;
+
+  --accent: #0f766e;
+  --accent-ink: #0b5d57;
+  --accent-soft: #e3f0ed;
+  --on-accent: #ffffff;
+  --focus: #0f766e;
+
+  --low: #4b8577;
+  --low-ink: #2f6155;
+  --low-soft: #e5efeb;
+  --med: #b7791f;
+  --med-ink: #87570f;
+  --med-soft: #f6ecda;
+  --high: #b4432f;
+  --high-ink: #963523;
+  --high-soft: #f6e4df;
+
+  --up: #b4432f;
+  --down: #0f766e;
+
+  --m-logreg: #55689c;
+  --m-random_forest: #2b8a7e;
+  --m-grad_boost: #bd5f3b;
+  --m-xgboost: #7d5a9e;
+  --m-catboost: #a37a1c;
+  --m-mlp: #3f7f4e;
+  --m-ft_transformer: #a5476b;
+  --m-ensemble: #2a2d33;
+
+  --chart-grid: #ebe9e3;
+  --chart-axis: #7b7f86;
+  --overlay: 0 1px 2px rgb(22 24 29 / 0.06), 0 12px 32px -8px rgb(22 24 29 / 0.18);
+  --scrim: rgb(22 24 29 / 0.32);
+}
+
+.dark {
+  --bg: #0e1116;
+  --surface: #151920;
+  --surface-2: #181d25;
+  --sunken: #0b0e12;
+  --hover: #1c212a;
+  --line: #262b34;
+  --line-strong: #353b46;
+  --fg: #e8e6e1;
+  --fg-2: #c4c2bc;
+  --muted: #8f939a;
+  --faint: #646972;
+
+  --accent: #4fae9f;
+  --accent-ink: #79c6b9;
+  --accent-soft: #17302d;
+  --on-accent: #07211e;
+  --focus: #6cc2b4;
+
+  --low: #6aa898;
+  --low-ink: #8cc4b5;
+  --low-soft: #17282a;
+  --med: #d2a04a;
+  --med-ink: #e2bb72;
+  --med-soft: #2d2617;
+  --high: #d77a64;
+  --high-ink: #eb9b86;
+  --high-soft: #33201c;
+
+  --up: #d77a64;
+  --down: #4fae9f;
+
+  --m-logreg: #8e9fd4;
+  --m-random_forest: #5cb8aa;
+  --m-grad_boost: #e08c67;
+  --m-xgboost: #b49ad6;
+  --m-catboost: #d9b25a;
+  --m-mlp: #7cc08c;
+  --m-ft_transformer: #dc8aa8;
+  --m-ensemble: #e6e4de;
+
+  --chart-grid: #222731;
+  --chart-axis: #858a93;
+  --overlay: 0 1px 2px rgb(0 0 0 / 0.4), 0 16px 40px -12px rgb(0 0 0 / 0.65);
+  --scrim: rgb(0 0 0 / 0.55);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-sunken: var(--sunken);
+  --color-hover: var(--hover);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-low: var(--low);
+  --color-low-ink: var(--low-ink);
+  --color-low-soft: var(--low-soft);
+  --color-med: var(--med);
+  --color-med-ink: var(--med-ink);
+  --color-med-soft: var(--med-soft);
+  --color-high: var(--high);
+  --color-high-ink: var(--high-ink);
+  --color-high-soft: var(--high-soft);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --shadow-overlay: var(--overlay);
+}
+
+@theme {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: 'Newsreader', 'Source Serif 4', Georgia, 'Times New Roman', serif;
+
+  /* Type scale: 12 / 13 / 14 / 16 / 20 / 28 / 36 */
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 18px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-md: 16px;
+  --text-md--line-height: 24px;
+  --text-lg: 20px;
+  --text-lg--line-height: 28px;
+  --text-lg--letter-spacing: -0.01em;
+  --text-xl: 28px;
+  --text-xl--line-height: 34px;
+  --text-xl--letter-spacing: -0.015em;
+  --text-2xl: 36px;
+  --text-2xl--line-height: 42px;
+  --text-2xl--letter-spacing: -0.02em;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* ---------- Base ---------- */
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+html.dark {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+#root {
+  min-height: 100dvh;
+}
+::selection {
+  background: var(--accent-soft);
+  color: var(--fg);
+}
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline-offset: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@layer components {
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'zero' 0;
+    letter-spacing: -0.01em;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .serif {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+  }
+  .skeleton {
+    background: var(--sunken);
+    border-radius: 4px;
+  }
+  .range {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 20px;
+    background: transparent;
+    cursor: pointer;
+  }
+  .range::-webkit-slider-runnable-track {
+    height: 2px;
+    background: var(--line-strong);
+    border-radius: 2px;
+  }
+  .range::-moz-range-track {
+    height: 2px;
+    background: var(--line-strong);
+  }
+  .range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    margin-top: -7px;
+    height: 16px;
+    width: 16px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1.5px solid var(--fg);
+  }
+  .range::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1.5px solid var(--fg);
+  }
+  .range:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
+/* Recharts: quiet axes and grid */
+.recharts-cartesian-grid line {
+  stroke: var(--chart-grid);
+}
+.recharts-text {
+  fill: var(--chart-axis);
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+.recharts-cartesian-axis-tick-value {
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+.recharts-cartesian-axis-tick-value.tick-cat {
+  font-family: var(--font-sans);
+  font-size: 12px;
+}
+.recharts-label {
+  fill: var(--muted);
+}
+.recharts-tooltip-cursor {
+  fill: var(--hover);
+}
+.recharts-surface:focus,
+.recharts-wrapper:focus,
+.recharts-sector:focus,
+.recharts-layer:focus {
+  outline: none;
+}
+
+.print-only {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---------- Print: one-page patient summary ---------- */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 16mm;
+  }
+  html,
+  html.dark {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #ffffff;
+    --sunken: #f3f2ee;
+    --line: #d8d6cf;
+    --fg: #000000;
+    --fg-2: #222222;
+    --muted: #555555;
+    color-scheme: light;
+  }
+  body {
+    background: #fff;
+    font-size: 11pt;
+  }
+  .no-print,
+  [data-sonner-toaster] {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-full {
+    width: 100% !important;
+    max-width: none !important;
+    position: static !important;
+    border: 0 !important;
+    padding: 0 !important;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+}

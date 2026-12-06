@@ -1,0 +1,235 @@
+{
+  "units": "probability",
+  "n_rows": 150,
+  "method": "permutation",
+  "importance": [
+    {
+      "feature": "number_inpatient",
+      "label": "Inpatient admissions (prior year)",
+      "mean_abs_shap": 0.010642,
+      "mean_shap": -0.001683
+    },
+    {
+      "feature": "discharge_disposition_id",
+      "label": "Discharge destination",
+      "mean_abs_shap": 0.010213,
+      "mean_shap": 0.004917
+    },
+    {
+      "feature": "diag_2_code",
+      "label": "Secondary diagnosis code",
+      "mean_abs_shap": 0.006939,
+      "mean_shap": -0.000648
+    },
+    {
+      "feature": "total_visits",
+      "label": "Total prior visits",
+      "mean_abs_shap": 0.005971,
+      "mean_shap": 0.000215
+    },
+    {
+      "feature": "medical_specialty",
+      "label": "Admitting specialty",
+      "mean_abs_shap": 0.00586,
+      "mean_shap": 0.000958
+    },
+    {
+      "feature": "diag_1_code",
+      "label": "Primary diagnosis code",
+      "mean_abs_shap": 0.005833,
+      "mean_shap": 0.000584
+    },
+    {
+      "feature": "diabetesMed",
+      "label": "On diabetes medication",
+      "mean_abs_shap": 0.005706,
+      "mean_shap": 0.00086
+    },
+    {
+      "feature": "prior_encounters",
+      "label": "Earlier admissions on record",
+      "mean_abs_shap": 0.005605,
+      "mean_shap": -0.001349
+    },
+    {
+      "feature": "diag_3_code",
+      "label": "Additional diagnosis code",
+      "mean_abs_shap": 0.005128,
+      "mean_shap": -0.000187
+    },
+    {
+      "feature": "diag_2_grp",
+      "label": "Secondary diagnosis group",
+      "mean_abs_shap": 0.004954,
+      "mean_shap": 0.000429
+    },
+    {
+      "feature": "diag_1_grp",
+      "label": "Primary diagnosis group",
+      "mean_abs_shap": 0.004416,
+      "mean_shap": -0.000647
+    },
+    {
+      "feature": "prior_readmissions_30d",
+      "label": "Earlier 30-day readmissions",
+      "mean_abs_shap": 0.004171,
+      "mean_shap": -0.000651
+    },
+    {
+      "feature": "metformin",
+      "label": "Metformin",
+      "mean_abs_shap": 0.002959,
+      "mean_shap": 0.000902
+    },
+    {
+      "feature": "number_diagnoses",
+      "label": "Number of diagnoses",
+      "mean_abs_shap": 0.002772,
+      "mean_shap": 0.000721
+    },
+    {
+      "feature": "time_in_hospital",
+      "label": "Length of stay (days)",
+      "mean_abs_shap": 0.002302,
+      "mean_shap": 0.000729
+    },
+    {
+      "feature": "number_outpatient",
+      "label": "Outpatient visits (prior year)",
+      "mean_abs_shap": 0.00213,
+      "mean_shap": -0.000397
+    },
+    {
+      "feature": "diag_3_grp",
+      "label": "Additional diagnosis group",
+      "mean_abs_shap": 0.001961,
+      "mean_shap": -0.00028
+    },
+    {
+      "feature": "admission_type_id",
+      "label": "Admission type",
+      "mean_abs_shap": 0.001945,
+      "mean_shap": 0.000645
+    },
+    {
+      "feature": "A1Cresult",
+      "label": "HbA1c result",
+      "mean_abs_shap": 0.001887,
+      "mean_shap": -0.000242
+    },
+    {
+      "feature": "number_emergency",
+      "label": "Emergency visits (prior year)",
+      "mean_abs_shap": 0.001853,
+      "mean_shap": 0.000483
+    },
+    {
+      "feature": "admission_source_id",
+      "label": "Admission source",
+      "mean_abs_shap": 0.001743,
+      "mean_shap": -0.000443
+    },
+    {
+      "feature": "n_med_changes",
+      "label": "Diabetes medication changes",
+      "mean_abs_shap": 0.001716,
+      "mean_shap": 0.000488
+    },
+    {
+      "feature": "num_medications",
+      "label": "Medications administered",
+      "mean_abs_shap": 0.001706,
+      "mean_shap": 1.9e-05
+    },
+    {
+      "feature": "age_num",
+      "label": "Age",
+      "mean_abs_shap": 0.001426,
+      "mean_shap": -0.000294
+    },
+    {
+      "feature": "race",
+      "label": "Race",
+      "mean_abs_shap": 0.001311,
+      "mean_shap": 0.000304
+    },
+    {
+      "feature": "insulin",
+      "label": "Insulin",
+      "mean_abs_shap": 0.001163,
+      "mean_shap": -0.000416
+    },
+    {
+      "feature": "glimepiride",
+      "label": "Glimepiride",
+      "mean_abs_shap": 0.001146,
+      "mean_shap": 0.000276
+    },
+    {
+      "feature": "prior_readmissions_any",
+      "label": "Earlier readmissions (any time)",
+      "mean_abs_shap": 0.001082,
+      "mean_shap": 0.0003
+    },
+    {
+      "feature": "num_lab_procedures",
+      "label": "Lab procedures",
+      "mean_abs_shap": 0.00088,
+      "mean_shap": 0.000105
+    },
+    {
+      "feature": "change",
+      "label": "Diabetes medication changed",
+      "mean_abs_shap": 0.000707,
+      "mean_shap": -0.000174
+    },
+    {
+      "feature": "n_meds_active",
+      "label": "Active diabetes medications",
+      "mean_abs_shap": 0.00062,
+      "mean_shap": -0.000192
+    },
+    {
+      "feature": "pioglitazone",
+      "label": "Pioglitazone",
+      "mean_abs_shap": 0.000542,
+      "mean_shap": 0.000345
+    },
+    {
+      "feature": "gender",
+      "label": "Gender",
+      "mean_abs_shap": 0.000504,
+      "mean_shap": 0.00021
+    },
+    {
+      "feature": "glyburide",
+      "label": "Glyburide",
+      "mean_abs_shap": 0.000498,
+      "mean_shap": 1.7e-05
+    },
+    {
+      "feature": "num_procedures",
+      "label": "Procedures (non-lab)",
+      "mean_abs_shap": 0.000391,
+      "mean_shap": -0.000198
+    },
+    {
+      "feature": "max_glu_serum",
+      "label": "Max glucose serum",
+      "mean_abs_shap": 0.000379,
+      "mean_shap": 1e-06
+    },
+    {
+      "feature": "glipizide",
+      "label": "Glipizide",
+      "mean_abs_shap": 0.000304,
+      "mean_shap": -0.00015
+    },
+    {
+      "feature": "rosiglitazone",
+      "label": "Rosiglitazone",
+      "mean_abs_shap": 0.000138,
+      "mean_shap": 2.9e-05
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "raw_encounters": 101766,
+  "raw_patients": 71518,
+  "removed_expired_or_hospice": 2423,
+  "removed_invalid_gender": 3,
+  "final_encounters": 99340,
+  "final_patients": 69987,
+  "positive_rate": 0.1138916851218039,
+  "positives": 11314
+}

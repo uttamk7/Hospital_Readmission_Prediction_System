@@ -1,0 +1,121 @@
+{
+  "versions": [
+    {
+      "name": "logreg",
+      "version": "v1",
+      "run_id": "20261128T083438Z",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.6619444543686628,
+      "test_roc_auc": 0.6730422994479532
+    },
+    {
+      "name": "random_forest",
+      "version": "v1",
+      "run_id": "20261128T083438Z",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.6698310671639559,
+      "test_roc_auc": 0.6769768793633448
+    },
+    {
+      "name": "grad_boost",
+      "version": "v1",
+      "run_id": "20261128T083438Z",
+      "display_name": "Gradient Boosting",
+      "cv_roc_auc_mean": 0.67115313584457,
+      "test_roc_auc": 0.6774011825984523
+    },
+    {
+      "name": "logreg",
+      "version": "v2",
+      "run_id": "20261128T090022Z",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.6629080164338315,
+      "test_roc_auc": 0.6729499391332052
+    },
+    {
+      "name": "random_forest",
+      "version": "v2",
+      "run_id": "20261128T090022Z",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.6698310671639559,
+      "test_roc_auc": 0.6769768793633448
+    },
+    {
+      "name": "grad_boost",
+      "version": "v2",
+      "run_id": "20261128T090022Z",
+      "display_name": "Gradient Boosting",
+      "cv_roc_auc_mean": 0.67115313584457,
+      "test_roc_auc": 0.6774011825984523
+    },
+    {
+      "name": "logreg",
+      "version": "v3",
+      "run_id": "20261128T144100Z",
+      "display_name": "Logistic Regression",
+      "cv_roc_auc_mean": 0.6748392997126118,
+      "test_roc_auc": 0.6889490438508369
+    },
+    {
+      "name": "random_forest",
+      "version": "v3",
+      "run_id": "20261128T144100Z",
+      "display_name": "Random Forest",
+      "cv_roc_auc_mean": 0.6776541773149349,
+      "test_roc_auc": 0.6901289322537472
+    },
+    {
+      "name": "grad_boost",
+      "version": "v3",
+      "run_id": "20261128T144100Z",
+      "display_name": "Gradient Boosting",
+      "cv_roc_auc_mean": 0.6797225836295214,
+      "test_roc_auc": 0.6910494338437276
+    },
+    {
+      "name": "xgboost",
+      "version": "v1",
+      "run_id": "20261128T144100Z",
+      "display_name": "XGBoost",
+      "cv_roc_auc_mean": 0.6832374570697691,
+      "test_roc_auc": 0.6940356362855381
+    },
+    {
+      "name": "catboost",
+      "version": "v1",
+      "run_id": "20261128T144100Z",
+      "display_name": "CatBoost",
+      "cv_roc_auc_mean": 0.684997246299267,
+      "test_roc_auc": 0.6951645142366065
+    },
+    {
+      "name": "mlp",
+      "version": "v1",
+      "run_id": "20261128T144100Z",
+      "display_name": "Neural Net (MLP)",
+      "cv_roc_auc_mean": 0.6677413665936563,
+      "test_roc_auc": 0.6753352402318988
+    },
+    {
+      "name": "ft_transformer",
+      "version": "v1",
+      "run_id": "20261128T144100Z",
+      "display_name": "FT-Transformer",
+      "cv_roc_auc_mean": 0.6707879795632948,
+      "test_roc_auc": 0.6817172922203074
+    },
+    {
+      "name": "ensemble",
+      "version": "v1",
+      "run_id": "20261128T144100Z",
+      "display_name": "Stacked Ensemble",
+      "cv_roc_auc_mean": 0.6861768033458079,
+      "test_roc_auc": 0.6965603930700426
+    }
+  ],
+  "recommended": {
+    "name": "ensemble",
+    "version": "v1"
+  },
+  "updated_at": "2026-11-28T16:15:28.478733+00:00"
+}

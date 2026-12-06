@@ -1,0 +1,412 @@
+{
+  "units": "log-odds",
+  "n_rows": 1000,
+  "method": "linear",
+  "importance": [
+    {
+      "feature": "prior_encounters",
+      "label": "Earlier admissions on record",
+      "mean_abs_shap": 1.558249,
+      "mean_shap": 0.238147
+    },
+    {
+      "feature": "prior_readmissions_any",
+      "label": "Earlier readmissions (any time)",
+      "mean_abs_shap": 1.541901,
+      "mean_shap": -0.230254
+    },
+    {
+      "feature": "discharge_disposition_id",
+      "label": "Discharge destination",
+      "mean_abs_shap": 0.190355,
+      "mean_shap": 0.039767
+    },
+    {
+      "feature": "number_inpatient",
+      "label": "Inpatient admissions (prior year)",
+      "mean_abs_shap": 0.183608,
+      "mean_shap": 0.028388
+    },
+    {
+      "feature": "diabetesMed",
+      "label": "On diabetes medication",
+      "mean_abs_shap": 0.083946,
+      "mean_shap": 0.011868
+    },
+    {
+      "feature": "diag_1_code",
+      "label": "Primary diagnosis code",
+      "mean_abs_shap": 0.077278,
+      "mean_shap": -0.001018
+    },
+    {
+      "feature": "medical_specialty",
+      "label": "Admitting specialty",
+      "mean_abs_shap": 0.070812,
+      "mean_shap": 0.024801
+    },
+    {
+      "feature": "number_diagnoses",
+      "label": "Number of diagnoses",
+      "mean_abs_shap": 0.068032,
+      "mean_shap": 0.008268
+    },
+    {
+      "feature": "diag_1_grp",
+      "label": "Primary diagnosis group",
+      "mean_abs_shap": 0.058348,
+      "mean_shap": -0.003074
+    },
+    {
+      "feature": "diag_2_grp",
+      "label": "Secondary diagnosis group",
+      "mean_abs_shap": 0.052192,
+      "mean_shap": -0.006786
+    },
+    {
+      "feature": "diag_3_code",
+      "label": "Additional diagnosis code",
+      "mean_abs_shap": 0.03927,
+      "mean_shap": 0.006694
+    },
+    {
+      "feature": "diag_3_grp",
+      "label": "Additional diagnosis group",
+      "mean_abs_shap": 0.038624,
+      "mean_shap": 0.000102
+    },
+    {
+      "feature": "diag_2_code",
+      "label": "Secondary diagnosis code",
+      "mean_abs_shap": 0.0352,
+      "mean_shap": 0.002773
+    },
+    {
+      "feature": "A1Cresult",
+      "label": "HbA1c result",
+      "mean_abs_shap": 0.034657,
+      "mean_shap": -0.002266
+    },
+    {
+      "feature": "age_num",
+      "label": "Age",
+      "mean_abs_shap": 0.03314,
+      "mean_shap": 0.000446
+    },
+    {
+      "feature": "metformin",
+      "label": "Metformin",
+      "mean_abs_shap": 0.030344,
+      "mean_shap": -0.005258
+    },
+    {
+      "feature": "admission_source_id",
+      "label": "Admission source",
+      "mean_abs_shap": 0.028176,
+      "mean_shap": -0.004898
+    },
+    {
+      "feature": "num_medications",
+      "label": "Medications administered",
+      "mean_abs_shap": 0.026418,
+      "mean_shap": -0.001544
+    },
+    {
+      "feature": "admission_type_id",
+      "label": "Admission type",
+      "mean_abs_shap": 0.025149,
+      "mean_shap": -0.003149
+    },
+    {
+      "feature": "insulin",
+      "label": "Insulin",
+      "mean_abs_shap": 0.023853,
+      "mean_shap": -0.003259
+    },
+    {
+      "feature": "n_med_changes",
+      "label": "Diabetes medication changes",
+      "mean_abs_shap": 0.023517,
+      "mean_shap": -0.001743
+    },
+    {
+      "feature": "number_emergency",
+      "label": "Emergency visits (prior year)",
+      "mean_abs_shap": 0.023303,
+      "mean_shap": 0.005061
+    },
+    {
+      "feature": "glimepiride",
+      "label": "Glimepiride",
+      "mean_abs_shap": 0.014102,
+      "mean_shap": 0.000858
+    },
+    {
+      "feature": "max_glu_serum",
+      "label": "Max glucose serum",
+      "mean_abs_shap": 0.01372,
+      "mean_shap": 0.002523
+    },
+    {
+      "feature": "change",
+      "label": "Diabetes medication changed",
+      "mean_abs_shap": 0.012431,
+      "mean_shap": -0.000298
+    },
+    {
+      "feature": "n_meds_active",
+      "label": "Active diabetes medications",
+      "mean_abs_shap": 0.011781,
+      "mean_shap": -0.000708
+    },
+    {
+      "feature": "num_lab_procedures",
+      "label": "Lab procedures",
+      "mean_abs_shap": 0.010648,
+      "mean_shap": -0.000296
+    },
+    {
+      "feature": "time_in_hospital",
+      "label": "Length of stay (days)",
+      "mean_abs_shap": 0.009386,
+      "mean_shap": 0.000212
+    },
+    {
+      "feature": "race",
+      "label": "Race",
+      "mean_abs_shap": 0.008615,
+      "mean_shap": -0.00146
+    },
+    {
+      "feature": "prior_readmissions_30d",
+      "label": "Earlier 30-day readmissions",
+      "mean_abs_shap": 0.008375,
+      "mean_shap": 0.001458
+    },
+    {
+      "feature": "pioglitazone",
+      "label": "Pioglitazone",
+      "mean_abs_shap": 0.007874,
+      "mean_shap": 0.000942
+    },
+    {
+      "feature": "gender",
+      "label": "Gender",
+      "mean_abs_shap": 0.006371,
+      "mean_shap": 0.000296
+    },
+    {
+      "feature": "glyburide",
+      "label": "Glyburide",
+      "mean_abs_shap": 0.005055,
+      "mean_shap": 0.000484
+    },
+    {
+      "feature": "glipizide",
+      "label": "Glipizide",
+      "mean_abs_shap": 0.004477,
+      "mean_shap": 0.001036
+    },
+    {
+      "feature": "num_procedures",
+      "label": "Procedures (non-lab)",
+      "mean_abs_shap": 0.003797,
+      "mean_shap": -0.000569
+    },
+    {
+      "feature": "rosiglitazone",
+      "label": "Rosiglitazone",
+      "mean_abs_shap": 0.002056,
+      "mean_shap": -0.000329
+    },
+    {
+      "feature": "number_outpatient",
+      "label": "Outpatient visits (prior year)",
+      "mean_abs_shap": 0.001909,
+      "mean_shap": -0.000657
+    },
+    {
+      "feature": "total_visits",
+      "label": "Total prior visits",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0
+    }
+  ],
+  "odds_ratios": [
+    {
+      "term": "Earlier admissions on record",
+      "feature": "prior_encounters",
+      "coef": 2.97242,
+      "odds_ratio": 19.53924,
+      "kind": "per 1 SD"
+    },
+    {
+      "term": "Earlier readmissions (any time)",
+      "feature": "prior_readmissions_any",
+      "coef": -2.93747,
+      "odds_ratio": 0.053,
+      "kind": "per 1 SD"
+    },
+    {
+      "term": "Discharge destination = This institution to Medicare\u2026 (15)",
+      "feature": "discharge_disposition_id",
+      "coef": 1.1212,
+      "odds_ratio": 3.06854,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = A psychiatric hospital of\u2026 (28)",
+      "feature": "discharge_disposition_id",
+      "coef": 1.04663,
+      "odds_ratio": 2.84803,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = Another rehab fac including rehab\u2026 (22)",
+      "feature": "discharge_disposition_id",
+      "coef": 0.9157,
+      "odds_ratio": 2.49853,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Otolaryngology",
+      "feature": "medical_specialty",
+      "coef": -0.90511,
+      "odds_ratio": 0.4045,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = A long term care hospital (23)",
+      "feature": "discharge_disposition_id",
+      "coef": -0.86835,
+      "odds_ratio": 0.41964,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Pediatrics-Endocrinology",
+      "feature": "medical_specialty",
+      "coef": -0.63879,
+      "odds_ratio": 0.52793,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Hematology",
+      "feature": "medical_specialty",
+      "coef": 0.57998,
+      "odds_ratio": 1.786,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Hematology/Oncology",
+      "feature": "medical_specialty",
+      "coef": 0.54337,
+      "odds_ratio": 1.7218,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = Another type of inpatient care\u2026 (5)",
+      "feature": "discharge_disposition_id",
+      "coef": 0.53705,
+      "odds_ratio": 1.71095,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = Not Mapped (25)",
+      "feature": "discharge_disposition_id",
+      "coef": -0.51427,
+      "odds_ratio": 0.59794,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = Home (1)",
+      "feature": "discharge_disposition_id",
+      "coef": -0.40112,
+      "odds_ratio": 0.66957,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Oncology",
+      "feature": "medical_specialty",
+      "coef": 0.37648,
+      "odds_ratio": 1.45714,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Neurology",
+      "feature": "medical_specialty",
+      "coef": -0.3162,
+      "odds_ratio": 0.72891,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Nephrology",
+      "feature": "medical_specialty",
+      "coef": 0.31002,
+      "odds_ratio": 1.36346,
+      "kind": "category level"
+    },
+    {
+      "term": "Inpatient admissions (prior year)",
+      "feature": "number_inpatient",
+      "coef": 0.30845,
+      "odds_ratio": 1.36132,
+      "kind": "per 1 SD"
+    },
+    {
+      "term": "Admitting specialty = Endocrinology",
+      "feature": "medical_specialty",
+      "coef": -0.30574,
+      "odds_ratio": 0.73658,
+      "kind": "category level"
+    },
+    {
+      "term": "Metformin = Up",
+      "feature": "metformin",
+      "coef": -0.25331,
+      "odds_ratio": 0.77623,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Orthopedics-Reconstructive",
+      "feature": "medical_specialty",
+      "coef": -0.24298,
+      "odds_ratio": 0.78429,
+      "kind": "category level"
+    },
+    {
+      "term": "Discharge destination = Home with home health service (6)",
+      "feature": "discharge_disposition_id",
+      "coef": -0.24056,
+      "odds_ratio": 0.78619,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = PhysicalMedicineandRehabilitation",
+      "feature": "medical_specialty",
+      "coef": 0.23502,
+      "odds_ratio": 1.26493,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Psychiatry",
+      "feature": "medical_specialty",
+      "coef": 0.23028,
+      "odds_ratio": 1.25896,
+      "kind": "category level"
+    },
+    {
+      "term": "Admitting specialty = Surgery-Cardiovascular/Thoracic",
+      "feature": "medical_specialty",
+      "coef": -0.21381,
+      "odds_ratio": 0.8075,
+      "kind": "category level"
+    },
+    {
+      "term": "Admission source = A Skilled Nursing Facility (SNF) (5)",
+      "feature": "admission_source_id",
+      "coef": -0.20655,
+      "odds_ratio": 0.81338,
+      "kind": "category level"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "name": "logreg",
+  "version": "v3",
+  "display_name": "Logistic Regression",
+  "algorithm": "LogisticRegression (regularised, class-weighted)",
+  "family": "classical",
+  "run_id": "20261128T144100Z",
+  "created_at": "2026-11-28T14:44:33.668266+00:00",
+  "training_seconds": 212.8,
+  "environment": {
+    "python": "3.12.3",
+    "sklearn": "1.9.1",
+    "shap": "0.54.1",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "dataset": {
+    "name": "UCI Diabetes 130-US Hospitals (1999-2008)",
+    "citation": "Strack B. et al. (2014) Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records. BioMed Research International, 781670. Data: UCI Machine Learning Repository, CC BY 4.0.",
+    "sha256": "0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97",
+    "cohort": {
+      "raw_encounters": 101766,
+      "raw_patients": 71518,
+      "removed_expired_or_hospice": 2423,
+      "removed_invalid_gender": 3,
+      "final_encounters": 99340,
+      "final_patients": 69987,
+      "positive_rate": 0.1138916851218039,
+      "positives": 11314
+    },
+    "split": {
+      "method": "GroupShuffleSplit by patient_nbr",
+      "test_size": 0.2,
+      "n_train": 79567,
+      "n_test": 19773,
+      "train_patients": 55989,
+      "test_patients": 13998,
+      "positive_rate_train": 0.11399198160041223,
+      "positive_rate_test": 0.11348808981945077,
+      "patient_overlap": 0
+    },
+    "sampled": false
+  },
+  "features": {
+    "numeric": [
+      "time_in_hospital",
+      "num_lab_procedures",
+      "num_procedures",
+      "num_medications",
+      "number_outpatient",
+      "number_emergency",
+      "number_inpatient",
+      "number_diagnoses",
+      "age_num",
+      "total_visits",
+      "n_med_changes",
+      "n_meds_active",
+      "prior_encounters",
+      "prior_readmissions_30d",
+      "prior_readmissions_any"
+    ],
+    "categorical": [
+      "race",
+      "gender",
+      "admission_type_id",
+      "discharge_disposition_id",
+      "admission_source_id",
+      "medical_specialty",
+      "diag_1_grp",
+      "diag_2_grp",
+      "diag_3_grp",
+      "max_glu_serum",
+      "A1Cresult",
+      "metformin",
+      "insulin",
+      "glipizide",
+      "glyburide",
+      "pioglitazone",
+      "rosiglitazone",
+      "glimepiride",
+      "change",
+      "diabetesMed"
+    ],
+    "codes": [
+      "diag_1_code",
+      "diag_2_code",
+      "diag_3_code"
+    ],
+    "raw_inputs": [
+      "race",
+      "gender",
+      "age",
+      "admission_type_id",
+      "discharge_disposition_id",
+      "admission_source_id",
+      "time_in_hospital",
+      "medical_specialty",
+      "num_lab_procedures",
+      "num_procedures",
+      "num_medications",
+      "number_outpatient",
+      "number_emergency",
+      "number_inpatient",
+      "diag_1",
+      "diag_2",
+      "diag_3",
+      "number_diagnoses",
+      "max_glu_serum",
+      "A1Cresult",
+      "metformin",
+      "repaglinide",
+      "nateglinide",
+      "chlorpropamide",
+      "glimepiride",
+      "acetohexamide",
+      "glipizide",
+      "glyburide",
+      "tolbutamide",
+      "pioglitazone",
+      "rosiglitazone",
+      "acarbose",
+      "miglitol",
+      "troglitazone",
+      "tolazamide",
+      "insulin",
+      "glyburide-metformin",
+      "glipizide-metformin",
+      "glimepiride-pioglitazone",
+      "metformin-rosiglitazone",
+      "metformin-pioglitazone",
+      "change",
+      "diabetesMed",
+      "prior_encounters",
+      "prior_readmissions_30d",
+      "prior_readmissions_any"
+    ]
+  },
+  "hyperparameters": {
+    "C": 0.12561043700013558,
+    "l1_ratio": 1.0,
+    "solver": "liblinear"
+  },
+  "search": {
+    "method": "RandomizedSearchCV",
+    "n_iter": 14,
+    "cv": "StratifiedGroupKFold(5)",
+    "refit_metric": "roc_auc",
+    "imbalance": "class weighting"
+  },
+  "cv": {
+    "roc_auc_mean": 0.6748392997126118,
+    "roc_auc_std": 0.002166060017876873,
+    "pr_auc_mean": 0.22684390412866118,
+    "pr_auc_std": 0.007460808319994088,
+    "fold_roc_auc": [
+      0.6713650420041327,
+      0.6738764069765596,
+      0.6764175413224158,
+      0.6748752110704325,
+      0.6776622971895179
+    ],
+    "fold_pr_auc": [
+      0.21669026220305754,
+      0.21947334865030724,
+      0.23614149749900964,
+      0.23151084053852214,
+      0.2304035717524095
+    ]
+  },
+  "calibration": {
+    "method": "Platt scaling on out-of-fold predictions",
+    "slope": 0.9083948861759918,
+    "intercept": -2.0416568842879004
+  },
+  "threshold": 0.105,
+  "threshold_strategy": "youden",
+  "threshold_rationale": "Youden's J (maximises sensitivity + specificity) on out-of-fold predictions",
+  "risk_tiers": {
+    "low": "p < 0.105 (below operating threshold)",
+    "medium": "0.105 <= p < 0.185",
+    "high": "p >= 0.185 (top decile of out-of-fold risk)",
+    "low_max": 0.105,
+    "high_min": 0.18474824362102032
+  },
+  "metrics_test": {
+    "n": 19773,
+    "positives": 2244,
+    "base_rate": 0.11348808981945077,
+    "roc_auc": 0.6889490438508369,
+    "pr_auc": 0.2433557122872977,
+    "brier": 0.09494832026427813,
+    "log_loss": 0.33002980105250956,
+    "lift_top_decile": 2.469180333189973,
+    "threshold": 0.105,
+    "tp": 1424,
+    "fp": 6469,
+    "tn": 11060,
+    "fn": 820,
+    "recall": 0.6345811051693404,
+    "specificity": 0.6309544183923783,
+    "precision": 0.18041302419865704,
+    "npv": 0.930976430976431,
+    "f1": 0.2809509716878761,
+    "accuracy": 0.6313660041470692,
+    "flagged_rate": 0.3991807009558489,
+    "brier_uncalibrated": 0.22078226084158015
+  },
+  "metrics_test_ci95": {
+    "roc_auc": [
+      0.677267938458375,
+      0.700371301358542
+    ],
+    "pr_auc": [
+      0.2260433683945147,
+      0.2598967547319538
+    ],
+    "brier": [
+      0.09169621188928843,
+      0.09795216474609354
+    ],
+    "recall": [
+      0.6146568812417719,
+      0.6545215311004784
+    ],
+    "precision": [
+      0.1719605557004565,
+      0.1889533766560155
+    ],
+    "f1": [
+      0.26962838804083944,
+      0.2917711651201161
+    ],
+    "specificity": [
+      0.6240590150931764,
+      0.6375077606557975
+    ]
+  },
+  "metrics_oof": {
+    "n": 79567,
+    "positives": 9070,
+    "base_rate": 0.11399198160041223,
+    "roc_auc": 0.6748535969510162,
+    "pr_auc": 0.22620654782886648,
+    "brier": 0.0963308078407772,
+    "log_loss": 0.33455838598454235,
+    "lift_top_decile": 2.4100524608635805,
+    "threshold": 0.105,
+    "tp": 5670,
+    "fp": 26367,
+    "tn": 44130,
+    "fn": 3400,
+    "recall": 0.6251378169790518,
+    "specificity": 0.6259840844291247,
+    "precision": 0.1769828635640041,
+    "npv": 0.9284662318535661,
+    "f1": 0.2758654243802759,
+    "accuracy": 0.625887616725527,
+    "flagged_rate": 0.40264179873565675
+  },
+  "explainer": "linear",
+  "shap_units": "log-odds",
+  "intended_use": "Decision support for prioritising post-discharge follow-up (transitional care) for adult diabetic inpatients. Research prototype for an academic capstone; not a medical device and not for clinical decision-making.",
+  "limitations": [
+    "Trained on diabetic inpatient encounters from 130 US hospitals, 1999-2008; may not transfer to other populations or eras.",
+    "Administrative/EHR fields only: no vital signs, detailed labs (beyond HbA1c and glucose), social factors or clinical notes.",
+    "Readmissions to hospitals outside the network are not observed in the data.",
+    "Encounter-level bootstrap CIs; patients with several encounters make samples mildly dependent.",
+    "Subgroup results for small groups (n < 100) are unreliable and are flagged as such."
+  ],
+  "notes": [
+    "Numeric features standardised; categoricals one-hot; ICD-9 codes target-encoded."
+  ]
+}

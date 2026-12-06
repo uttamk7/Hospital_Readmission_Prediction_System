@@ -1,0 +1,171 @@
+{
+  "threshold": 0.11,
+  "min_reliable_group_size": 100,
+  "attributes": {
+    "gender": {
+      "groups": [
+        {
+          "group": "Female",
+          "n": 10726,
+          "base_rate": 0.11449,
+          "mean_predicted": 0.11639,
+          "roc_auc": 0.70426,
+          "recall": 0.70114,
+          "fpr": 0.4124,
+          "precision": 0.1802,
+          "flagged_rate": 0.44546,
+          "reliable": true
+        },
+        {
+          "group": "Male",
+          "n": 9047,
+          "base_rate": 0.1123,
+          "mean_predicted": 0.11248,
+          "roc_auc": 0.68207,
+          "recall": 0.62795,
+          "fpr": 0.36957,
+          "precision": 0.17693,
+          "flagged_rate": 0.39859,
+          "reliable": true
+        }
+      ],
+      "equal_opportunity_gap": 0.07319,
+      "fpr_gap": 0.04283,
+      "auc_gap": 0.02219
+    },
+    "race": {
+      "groups": [
+        {
+          "group": "AfricanAmerican",
+          "n": 3697,
+          "base_rate": 0.10793,
+          "mean_predicted": 0.11523,
+          "roc_auc": 0.69231,
+          "recall": 0.67168,
+          "fpr": 0.39842,
+          "precision": 0.16941,
+          "flagged_rate": 0.42791,
+          "reliable": true
+        },
+        {
+          "group": "Asian",
+          "n": 116,
+          "base_rate": 0.08621,
+          "mean_predicted": 0.09687,
+          "roc_auc": 0.66792,
+          "recall": 0.7,
+          "fpr": 0.33962,
+          "precision": 0.16279,
+          "flagged_rate": 0.37069,
+          "reliable": true
+        },
+        {
+          "group": "Caucasian",
+          "n": 14813,
+          "base_rate": 0.11719,
+          "mean_predicted": 0.11595,
+          "roc_auc": 0.69196,
+          "recall": 0.67108,
+          "fpr": 0.39994,
+          "precision": 0.18217,
+          "flagged_rate": 0.43172,
+          "reliable": true
+        },
+        {
+          "group": "Hispanic",
+          "n": 398,
+          "base_rate": 0.09045,
+          "mean_predicted": 0.10473,
+          "roc_auc": 0.78453,
+          "recall": 0.77778,
+          "fpr": 0.33149,
+          "precision": 0.18919,
+          "flagged_rate": 0.37186,
+          "reliable": true
+        },
+        {
+          "group": "Missing",
+          "n": 447,
+          "base_rate": 0.07159,
+          "mean_predicted": 0.09322,
+          "roc_auc": 0.64383,
+          "recall": 0.4375,
+          "fpr": 0.29157,
+          "precision": 0.1037,
+          "flagged_rate": 0.30201,
+          "reliable": true
+        },
+        {
+          "group": "Other",
+          "n": 302,
+          "base_rate": 0.10265,
+          "mean_predicted": 0.092,
+          "roc_auc": 0.71622,
+          "recall": 0.54839,
+          "fpr": 0.23616,
+          "precision": 0.20988,
+          "flagged_rate": 0.26821,
+          "reliable": true
+        }
+      ],
+      "equal_opportunity_gap": 0.34028,
+      "fpr_gap": 0.16378,
+      "auc_gap": 0.1407
+    },
+    "age_band": {
+      "groups": [
+        {
+          "group": "40-64",
+          "n": 5376,
+          "base_rate": 0.10417,
+          "mean_predicted": 0.09983,
+          "roc_auc": 0.7269,
+          "recall": 0.60536,
+          "fpr": 0.26827,
+          "precision": 0.20785,
+          "flagged_rate": 0.30339,
+          "reliable": true
+        },
+        {
+          "group": "65-79",
+          "n": 9277,
+          "base_rate": 0.11426,
+          "mean_predicted": 0.11804,
+          "roc_auc": 0.68141,
+          "recall": 0.68019,
+          "fpr": 0.41889,
+          "precision": 0.17319,
+          "flagged_rate": 0.44874,
+          "reliable": true
+        },
+        {
+          "group": "80+",
+          "n": 3831,
+          "base_rate": 0.1219,
+          "mean_predicted": 0.12845,
+          "roc_auc": 0.61699,
+          "recall": 0.69165,
+          "fpr": 0.55262,
+          "precision": 0.14803,
+          "flagged_rate": 0.56956,
+          "reliable": true
+        },
+        {
+          "group": "<40",
+          "n": 1289,
+          "base_rate": 0.1218,
+          "mean_predicted": 0.11033,
+          "roc_auc": 0.80206,
+          "recall": 0.73885,
+          "fpr": 0.25795,
+          "precision": 0.28431,
+          "flagged_rate": 0.31652,
+          "reliable": true
+        }
+      ],
+      "equal_opportunity_gap": 0.13349,
+      "fpr_gap": 0.29467,
+      "auc_gap": 0.18507
+    }
+  }
+}
